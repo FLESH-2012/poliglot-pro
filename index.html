@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html lang="uz" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Darslik PRO — Ingliz, Rus va Xitoy Tillari Akademiyasi</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            cn: ['"Noto Sans SC"', 'Inter', 'sans-serif'],
+          },
+          animation: {
+            'float-slow': 'floatSlow 8s ease-in-out infinite',
+            'float-delayed': 'floatSlow 10s ease-in-out 2.5s infinite',
+            'pulse-soft': 'pulseSoft 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shake': 'shakeX 0.42s cubic-bezier(.36,.07,.19,.97) both',
+            'pop-in': 'popIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+            'xp-fly': 'xpFly 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+          },
+          keyframes: {
+            floatSlow: {
+              '0%, 100%': { transform: 'translate3d(0, 0, 0) scale(1)' },
+              '50%': { transform: 'translate3d(20px, -24px, 0) scale(1.06)' },
+            },
+            pulseSoft: {
+              '0%, 100%': { opacity: '1', transform: 'scale(1)' },
+              '50%': { opacity: '0.8', transform: 'scale(0.97)' },
+            },
+            shakeX: {
+              '10%, 90%': { transform: 'translate3d(-2px, 0, 0)' },
+              '20%, 80%': { transform: 'translate3d(4px, 0, 0)' },
+              '30%, 50%, 70%': { transform: 'translate3d(-6px, 0, 0)' },
+              '40%, 60%': { transform: 'translate3d(6px, 0, 0)' },
+            },
+            popIn: {
+              '0%': { opacity: '0', transform: 'translateY(10px) scale(0.98)' },
+              '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+            },
+            xpFly: {
+              '0%': { opacity: '1', transform: 'translateY(0) scale(0.9)' },
+              '60%': { opacity: '1', transform: 'translateY(-28px) scale(1.1)' },
+              '100%': { opacity: '0', transform: 'translateY(-50px) scale(0.95)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.35); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.6); }
+
+    .glass-panel {
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    /* Sound Wave Animation */
+    @keyframes soundWave {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    .speaking-bar {
+      display: inline-block;
+      width: 3px;
+      height: 14px;
+      border-radius: 999px;
+      background: currentColor;
+      animation: soundWave 0.65s ease-in-out infinite;
+    }
+    .speaking-bar:nth-child(2) { animation-delay: 0.14s; }
+    .speaking-bar:nth-child(3) { animation-delay: 0.28s; }
+    .speaking-bar:nth-child(4) { animation-delay: 0.42s; }
+
+    /* 3D Flip Flashcard Styles */
+    .perspective-1000 { perspective: 1000px; }
+    .preserve-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.65s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+
+    /* Confetti Particle Animation */
+    @keyframes confettiFall {
+      0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(var(--tx), var(--ty), 0) rotate(720deg) scale(0.4);
+      }
+    }
+    .confetti-piece {
+      position: fixed;
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confettiFall 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-indigo-500/30 selection:text-indigo-200 overflow-x-hidden transition-colors duration-300">
+
+  <!-- Animated Ambient Background Orbs -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+    <div class="animate-float-slow absolute -top-24 -left-24 w-80 h-80 sm:w-[26rem] sm:h-[26rem] rounded-full bg-indigo-500/15 dark:bg-indigo-600/20 blur-3xl"></div>
+    <div class="animate-float-delayed absolute top-1/3 -right-24 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full bg-cyan-500/15 dark:bg-cyan-500/15 blur-3xl"></div>
+    <div class="animate-float-slow absolute -bottom-28 left-1/3 w-80 h-80 rounded-full bg-emerald-500/10 dark:bg-emerald-500/10 blur-3xl"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-[calc(100vw-2.5rem)] pointer-events-none"></div>
+
+  <!-- Main Container -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6">
+
+    <!-- ==================== PRO TOP HEADER & LEVEL HUD ==================== -->
+    <header class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-4 sm:p-5 shadow-xl shadow-slate-900/5 dark:shadow-black/30 mb-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Brand & Level Badge -->
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-indigo-500 via-cyan-500 to-emerald-400 p-[2px] shadow-lg shadow-indigo-500/25 shrink-0">
+            <div class="w-full h-full rounded-[14px] bg-slate-950 flex flex-col items-center justify-center text-white leading-none">
+              <span class="text-[10px] font-bold text-cyan-400 tracking-widest">PRO</span>
+              <span class="font-black text-base sm:text-lg">100</span>
+            </div>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="text-lg sm:text-2xl font-black tracking-tight bg-gradient-to-r from-indigo-500 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
+                Poliglot PRO Akademiyasi
+              </h1>
+              <span id="user-level-badge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30">
+                🌱 Boshlang'ich
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">
+              Ingliz • Rus • Xitoy tillari — 100 ta interaktiv dars, kartochka, audio va testlar.
+            </p>
+          </div>
+        </div>
+
+        <!-- HUD Pills & Actions -->
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-2 sm:gap-2.5">
+          <div class="flex items-center gap-2 px-3 py-2 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-amber-600 dark:text-amber-300">
+            <span class="text-base">🔥</span>
+            <div class="leading-tight">
+              <div class="text-[10px] uppercase tracking-wider opacity-80 font-bold">Seriya</div>
+              <div id="stat-streak" class="text-xs sm:text-sm font-extrabold">1 kun</div>
+            </div>
+          </div>
+
+          <div class="relative flex items-center gap-2 px-3 py-2 rounded-2xl bg-indigo-500/10 border border-indigo-500/25 text-indigo-600 dark:text-indigo-300">
+            <span class="text-base">⚡</span>
+            <div class="leading-tight">
+              <div class="text-[10px] uppercase tracking-wider opacity-80 font-bold">XP Ball</div>
+              <div id="stat-xp" class="text-xs sm:text-sm font-extrabold">0 XP</div>
+            </div>
+            <span id="xp-popup" class="hidden absolute -top-2 right-2 text-xs font-black text-emerald-400 pointer-events-none">+25 XP</span>
+          </div>
+
+          <div class="flex items-center gap-2 px-3 py-2 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-600 dark:text-emerald-300">
+            <span class="text-base">🏆</span>
+            <div class="leading-tight">
+              <div class="text-[10px] uppercase tracking-wider opacity-80 font-bold">Yodlangan</div>
+              <div id="stat-mastered" class="text-xs sm:text-sm font-extrabold">0 / 100</div>
+            </div>
+          </div>
+
+          <button
+            id="theme-toggle-btn"
+            type="button"
+            aria-label="Mavzuni almashtirish"
+            class="p-2.5 rounded-2xl bg-slate-200/75 dark:bg-slate-800/85 hover:bg-slate-300/75 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700 transition cursor-pointer"
+          >
+            <span id="theme-icon" class="text-base leading-none">☀️</span>
+          </button>
+
+          <button
+            id="reset-progress-btn"
+            type="button"
+            class="px-3 py-2.5 rounded-2xl text-xs font-bold bg-rose-500/10 hover:bg-rose-500/20 text-rose-600 dark:text-rose-300 border border-rose-500/25 transition cursor-pointer"
+          >
+            Tozalash
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== PRO ANIMATED NAVIGATION MENU ==================== -->
+    <nav aria-label="Asosiy til menyusi" class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-2.5 sm:p-3 shadow-xl shadow-slate-900/5 dark:shadow-black/30 mb-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5" id="pro-nav-menu">
+        <!-- 1. Bosh menyu (Dashboard) -->
+        <button
+          type="button"
+          data-nav="dashboard"
+          class="pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border transition-all duration-300 cursor-pointer"
+        >
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xl">🏠</span>
+            <span id="nav-badge-all" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-slate-500/15">0%</span>
+          </div>
+          <div class="font-extrabold text-xs sm:text-sm">Bosh menyu</div>
+          <div class="text-[11px] opacity-75 truncate">Umumiy natija & 100 dars</div>
+          <div class="w-full h-1.5 rounded-full bg-slate-300/40 dark:bg-slate-700/60 mt-2 overflow-hidden">
+            <div id="nav-bar-all" class="h-full rounded-full bg-gradient-to-r from-indigo-500 via-cyan-400 to-emerald-400 transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </button>
+
+        <!-- 2. Ingliz tili -->
+        <button
+          type="button"
+          data-nav="en"
+          class="pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border transition-all duration-300 cursor-pointer"
+        >
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xl">🇬🇧</span>
+            <span id="nav-badge-en" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-500/15 text-indigo-500 dark:text-indigo-300">0/34</span>
+          </div>
+          <div class="font-extrabold text-xs sm:text-sm">Ingliz tili</div>
+          <div class="text-[11px] opacity-75 truncate">English • 34 darslik</div>
+          <div class="w-full h-1.5 rounded-full bg-slate-300/40 dark:bg-slate-700/60 mt-2 overflow-hidden">
+            <div id="nav-bar-en" class="h-full rounded-full bg-indigo-500 transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </button>
+
+        <!-- 3. Rus tili -->
+        <button
+          type="button"
+          data-nav="ru"
+          class="pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border transition-all duration-300 cursor-pointer"
+        >
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xl">🇷🇺</span>
+            <span id="nav-badge-ru" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-600 dark:text-cyan-300">0/33</span>
+          </div>
+          <div class="font-extrabold text-xs sm:text-sm">Rus tili</div>
+          <div class="text-[11px] opacity-75 truncate">Русский • 33 darslik</div>
+          <div class="w-full h-1.5 rounded-full bg-slate-300/40 dark:bg-slate-700/60 mt-2 overflow-hidden">
+            <div id="nav-bar-ru" class="h-full rounded-full bg-cyan-500 transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </button>
+
+        <!-- 4. Xitoy tili -->
+        <button
+          type="button"
+          data-nav="zh"
+          class="pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border transition-all duration-300 cursor-pointer"
+        >
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xl">🇨🇳</span>
+            <span id="nav-badge-zh" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">0/33</span>
+          </div>
+          <div class="font-extrabold text-xs sm:text-sm">Xitoy tili</div>
+          <div class="text-[11px] opacity-75 truncate">汉语 • 33 darslik</div>
+          <div class="w-full h-1.5 rounded-full bg-slate-300/40 dark:bg-slate-700/60 mt-2 overflow-hidden">
+            <div id="nav-bar-zh" class="h-full rounded-full bg-emerald-500 transition-all duration-500" style="width: 0%"></div>
+          </div>
+        </button>
+
+        <!-- 5. Lug'at / Takrorlash -->
+        <button
+          type="button"
+          data-nav="review"
+          class="pro-nav-item col-span-2 sm:col-span-1 group relative overflow-hidden rounded-2xl p-3 text-left border transition-all duration-300 cursor-pointer"
+        >
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xl">🧠</span>
+            <span id="nav-badge-review" class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300">Mini Test</span>
+          </div>
+          <div class="font-extrabold text-xs sm:text-sm">Lug'at / Takrorlash</div>
+          <div class="text-[11px] opacity-75 truncate">Yodlanganlar & Sinov</div>
+          <div class="w-full h-1.5 rounded-full bg-slate-300/40 dark:bg-slate-700/60 mt-2 overflow-hidden">
+            <div id="nav-bar-review" class="h-full rounded-full bg-amber-500 transition-all duration-500" style="width: 100%"></div>
+          </div>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==================== VIEW 1: DASHBOARD (BOSH MENYU) ==================== -->
+    <section id="view-dashboard" class="space-y-6 animate-pop-in">
+      <!-- Language Course Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- English Card -->
+        <div class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-indigo-500/30 rounded-3xl p-6 shadow-xl flex flex-col justify-between hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">🇬🇧</span>
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 border border-indigo-500/25">
+                1 – 34 Darslar
+              </span>
+            </div>
+            <h2 class="text-xl font-black text-slate-900 dark:text-white">Ingliz tili (English)</h2>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
+              Kundalik muloqot, salomlashuv, sayohat, vaqt va eng kerakli 34 ta asosiy ibora.
+            </p>
+          </div>
+          <div class="mt-6">
+            <div class="flex justify-between text-xs font-bold mb-1.5">
+              <span class="text-slate-500 dark:text-slate-400">O'zlashtirish</span>
+              <span id="dash-en-text" class="text-indigo-500">0 / 34 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden mb-4">
+              <div id="dash-en-bar" class="h-full rounded-full bg-indigo-500 transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <button
+              type="button"
+              data-jump-lang="en"
+              class="w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/25 transition cursor-pointer active:scale-95"
+            >
+              Ingliz tilini boshlash →
+            </button>
+          </div>
+        </div>
+
+        <!-- Russian Card -->
+        <div class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-cyan-500/30 rounded-3xl p-6 shadow-xl flex flex-col justify-between hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">🇷🇺</span>
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25">
+                35 – 67 Darslar
+              </span>
+            </div>
+            <h2 class="text-xl font-black text-slate-900 dark:text-white">Rus tili (Русский)</h2>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
+              Kirill alifbosi yordamchisi, to'g'ri urg'u, hurmat shakllari va jonli suhbatlar.
+            </p>
+          </div>
+          <div class="mt-6">
+            <div class="flex justify-between text-xs font-bold mb-1.5">
+              <span class="text-slate-500 dark:text-slate-400">O'zlashtirish</span>
+              <span id="dash-ru-text" class="text-cyan-500">0 / 33 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden mb-4">
+              <div id="dash-ru-bar" class="h-full rounded-full bg-cyan-500 transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <button
+              type="button"
+              data-jump-lang="ru"
+              class="w-full py-3 rounded-2xl bg-cyan-600 hover:bg-cyan-500 text-white font-bold text-sm shadow-lg shadow-cyan-600/25 transition cursor-pointer active:scale-95"
+            >
+              Rus tilini boshlash →
+            </button>
+          </div>
+        </div>
+
+        <!-- Chinese Card -->
+        <div class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-emerald-500/30 rounded-3xl p-6 shadow-xl flex flex-col justify-between hover:-translate-y-1 transition-all duration-300">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-4xl">🇨🇳</span>
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                68 – 100 Darslar
+              </span>
+            </div>
+            <h2 class="text-xl font-black text-slate-900 dark:text-white">Xitoy tili (汉语)</h2>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
+              Iyerogliflar, Pinyin ohanglari va kundalik hayotda eng kerakli 33 ta xitoycha ibora.
+            </p>
+          </div>
+          <div class="mt-6">
+            <div class="flex justify-between text-xs font-bold mb-1.5">
+              <span class="text-slate-500 dark:text-slate-400">O'zlashtirish</span>
+              <span id="dash-zh-text" class="text-emerald-500">0 / 33 (0%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden mb-4">
+              <div id="dash-zh-bar" class="h-full rounded-full bg-emerald-500 transition-all duration-500" style="width: 0%"></div>
+            </div>
+            <button
+              type="button"
+              data-jump-lang="zh"
+              class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 transition cursor-pointer active:scale-95"
+            >
+              Xitoy tilini boshlash →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Continue & All 100 Lessons Grid Overview -->
+      <div class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-5 sm:p-6 shadow-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-5">
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">
+              🗺️ 100 ta darslik xaritasi
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              Istalgan dars raqamini bosing va darhol o'rganishni boshlang. Yashil rang — yodlangan darslar.
+            </p>
+          </div>
+          <button
+            id="continue-last-btn"
+            type="button"
+            class="px-5 py-3 rounded-2xl bg-gradient-to-r from-indigo-600 via-cyan-500 to-emerald-500 text-white font-extrabold text-xs sm:text-sm shadow-lg shadow-indigo-500/25 hover:opacity-95 transition cursor-pointer shrink-0"
+          >
+            ▶ Oxirgi darsni davom ettirish (#1)
+          </button>
+        </div>
+
+        <div id="dashboard-map-grid" class="grid grid-cols-5 sm:grid-cols-10 md:grid-cols-12 lg:grid-cols-20 gap-2"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: LANGUAGE STUDIO (EN / RU / ZH) ==================== -->
+    <section id="view-studio" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Left Column: Search, Filter & Filtered Language Lessons -->
+      <div class="lg:col-span-5 glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-4 sm:p-5 shadow-xl">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 id="studio-sidebar-title" class="text-base sm:text-lg font-black text-slate-900 dark:text-white">
+            🇬🇧 Ingliz tili darslari
+          </h2>
+          <span id="visible-count-label" class="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-500/15 text-indigo-600 dark:text-indigo-300">
+            34 ta dars
+          </span>
+        </div>
+
+        <!-- Search & Status Filter -->
+        <div class="flex flex-col sm:flex-row gap-2 mb-3.5">
+          <div class="relative flex-1">
+            <input
+              id="lesson-search-input"
+              type="text"
+              placeholder="So'z, tarjima yoki mavzu qidiring..."
+              class="w-full pl-9 pr-3 py-2.5 rounded-xl text-sm bg-slate-100/90 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+            />
+            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">🔍</span>
+          </div>
+          <select
+            id="status-filter-select"
+            aria-label="Holat bo'yicha saralash"
+            class="px-3 py-2.5 rounded-xl text-xs font-bold bg-slate-100/90 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer"
+          >
+            <option value="all">Barchasi</option>
+            <option value="unmastered">Yodlanmagan</option>
+            <option value="mastered">Yodlangan ✅</option>
+          </select>
+        </div>
+
+        <!-- Scrollable Lesson List -->
+        <div
+          id="lesson-list"
+          class="space-y-2 max-h-[540px] lg:max-h-[640px] overflow-y-auto pr-1"
+        ></div>
+      </div>
+
+      <!-- Right Column: Interactive PRO Lesson Workspace -->
+      <div class="lg:col-span-7 space-y-5">
+        <div id="active-lesson-card" class="glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-5 sm:p-7 shadow-xl animate-pop-in">
+          <!-- Top Meta & Memorized Toggle -->
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="lesson-number-badge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 border border-indigo-500/25">
+                Dars #1
+              </span>
+              <span id="lesson-lang-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25">
+                🇬🇧 Ingliz tili
+              </span>
+              <span id="lesson-topic-badge" class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                Salomlashuv
+              </span>
+            </div>
+
+            <button
+              id="toggle-memorized-btn"
+              type="button"
+              class="px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold transition flex items-center gap-2 cursor-pointer border"
+            >
+              <span id="memorized-btn-icon">📌</span>
+              <span id="memorized-btn-text">Yodladim deb belgilash</span>
+            </button>
+          </div>
+
+          <!-- 4 Interactive Mode Tabs inside Lesson -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1.5 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/70 mb-6" role="tablist">
+            <button
+              type="button"
+              data-mode="listen"
+              class="mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-extrabold transition cursor-pointer"
+            >
+              🔊 Eshitish
+            </button>
+            <button
+              type="button"
+              data-mode="flashcard"
+              class="mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-extrabold transition cursor-pointer"
+            >
+              🃏 Kartochka
+            </button>
+            <button
+              type="button"
+              data-mode="write"
+              class="mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-extrabold transition cursor-pointer"
+            >
+              ✍️ Yozish
+            </button>
+            <button
+              type="button"
+              data-mode="quiz"
+              class="mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-extrabold transition cursor-pointer"
+            >
+              🎯 Tezkor test
+            </button>
+          </div>
+
+          <!-- MODE A: ESHITISH & TALAFFUZ -->
+          <div id="mode-panel-listen" class="space-y-5">
+            <div class="rounded-2xl bg-gradient-to-br from-slate-100/90 via-white to-indigo-50/70 dark:from-slate-800/75 dark:via-slate-900/70 dark:to-indigo-950/35 border border-slate-200/80 dark:border-slate-700/70 p-5 sm:p-6">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">
+                    Maqsadli ibora / so'z
+                  </div>
+                  <div id="lesson-target" class="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white break-words">
+                    Hello
+                  </div>
+                  <div id="lesson-pronunciation" class="text-sm sm:text-base font-bold text-indigo-600 dark:text-cyan-400 mt-1.5">
+                    [xelou]
+                  </div>
+                </div>
+
+                <!-- Normal & Slow (0.65x) Audio Buttons -->
+                <div class="flex flex-wrap sm:flex-col items-center sm:items-end gap-2 shrink-0">
+                  <button
+                    id="speak-target-btn"
+                    type="button"
+                    class="px-4 py-3 rounded-2xl bg-gradient-to-r from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white font-bold text-sm shadow-lg shadow-indigo-600/25 transition flex items-center gap-2.5 cursor-pointer active:scale-95"
+                  >
+                    <span id="speak-target-icon">🔊</span>
+                    <span id="speak-target-label">Eshitish (1.0x)</span>
+                  </button>
+                  <button
+                    id="speak-slow-btn"
+                    type="button"
+                    class="px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-500/15 hover:bg-amber-500/25 text-amber-700 dark:text-amber-300 border border-amber-500/30 transition flex items-center gap-1.5 cursor-pointer active:scale-95"
+                  >
+                    <span>🐢</span>
+                    <span>Sekin (0.65x)</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-4 border-t border-slate-200/80 dark:border-slate-700/70 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">O'zbekcha tarjimasi</div>
+                  <div id="lesson-translation" class="text-base sm:text-lg font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">
+                    Salom
+                  </div>
+                </div>
+                <div>
+                  <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Qisqa izoh / maslahat</div>
+                  <div id="lesson-tip" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5 leading-relaxed">
+                    Kundalik salomlashuv.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Example Sentence Box -->
+            <div class="rounded-2xl bg-slate-100/80 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/60 p-4 sm:p-5">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  💬 Gapda qo'llanilishi
+                </span>
+                <button
+                  id="speak-example-btn"
+                  type="button"
+                  class="px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-600 dark:text-indigo-300 transition flex items-center gap-1.5 cursor-pointer"
+                >
+                  <span>🔈</span>
+                  <span>Gapni eshitish</span>
+                </button>
+              </div>
+              <p id="lesson-example-target" class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                Hello! Nice to meet you.
+              </p>
+              <p id="lesson-example-translit" class="text-xs sm:text-sm text-indigo-600 dark:text-cyan-400 mt-0.5">
+                [xelou! nays tu miit yu]
+              </p>
+              <p id="lesson-example-uz" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">
+                Salom! Siz bilan tanishganimdan xursandman.
+              </p>
+            </div>
+          </div>
+
+          <!-- MODE B: 3D FLIP FLASHCARD -->
+          <div id="mode-panel-flashcard" class="hidden space-y-4">
+            <div class="perspective-1000 w-full h-64 sm:h-72 cursor-pointer" id="flashcard-container">
+              <div id="flashcard-inner" class="preserve-3d relative w-full h-full">
+                <!-- Front Side -->
+                <div class="backface-hidden absolute inset-0 rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-700 to-cyan-700 text-white p-6 flex flex-col items-center justify-center text-center shadow-xl border border-white/15">
+                  <span class="text-xs font-bold uppercase tracking-widest text-cyan-200 mb-2">Old tomoni • Aylantirish uchun bosing</span>
+                  <div id="fc-front-target" class="text-3xl sm:text-5xl font-black tracking-tight mb-2">Hello</div>
+                  <div id="fc-front-pron" class="text-sm sm:text-base font-semibold text-cyan-200">[xelou]</div>
+                  <button
+                    id="fc-speak-btn"
+                    type="button"
+                    class="mt-4 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition cursor-pointer"
+                  >
+                    🔊 Talaffuzni eshitish
+                  </button>
+                </div>
+
+                <!-- Back Side -->
+                <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-3xl bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900 text-white p-6 flex flex-col items-center justify-center text-center shadow-xl border border-white/15">
+                  <span class="text-xs font-bold uppercase tracking-widest text-emerald-200 mb-2">O'zbekcha tarjimasi</span>
+                  <div id="fc-back-uz" class="text-2xl sm:text-4xl font-black mb-2">Salom</div>
+                  <p id="fc-back-example" class="text-xs sm:text-sm text-emerald-100/90 max-w-md">
+                    Hello! Nice to meet you.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <button
+                id="flip-card-btn"
+                type="button"
+                class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition cursor-pointer"
+              >
+                🔄 Kartochkani aylantirish
+              </button>
+              <button
+                id="fc-master-btn"
+                type="button"
+                class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/25 transition cursor-pointer"
+              >
+                ✅ Yodladim (+15 XP)
+              </button>
+            </div>
+          </div>
+
+          <!-- MODE C: YOZIB MASHQ QILISH -->
+          <div id="mode-panel-write" class="hidden">
+            <div id="practice-box" class="rounded-2xl bg-gradient-to-br from-indigo-500/5 via-cyan-500/5 to-emerald-500/5 dark:from-indigo-500/10 dark:via-cyan-500/10 dark:to-emerald-500/10 border border-indigo-500/25 p-4 sm:p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                    ✍️ Yozib tekshirish mashqi
+                  </h3>
+                  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+                    O'zbekcha ma'nosiga qarab maqsadli so'zni yozing (+25 XP).
+                  </p>
+                </div>
+                <span id="practice-attempts-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-200/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  Urinish: 0
+                </span>
+              </div>
+
+              <div class="mb-3 px-3.5 py-2.5 rounded-xl bg-white/80 dark:bg-slate-900/70 border border-slate-200/70 dark:border-slate-700/60 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+                <div>
+                  <span class="text-slate-500 dark:text-slate-400">Vazifa:</span>
+                  <strong id="practice-prompt-uz" class="text-slate-900 dark:text-white ml-1">Salom</strong>
+                  <span class="text-slate-400 ml-1.5" id="practice-char-hint"></span>
+                </div>
+                <button
+                  id="show-hint-btn"
+                  type="button"
+                  class="text-xs font-bold text-amber-600 dark:text-amber-400 hover:underline cursor-pointer"
+                >
+                  💡 Harf ochish
+                </button>
+              </div>
+
+              <form id="practice-form" class="flex flex-col sm:flex-row gap-2.5">
+                <input
+                  id="practice-input"
+                  type="text"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="Shu yerga yozing..."
+                  class="flex-1 px-4 py-3 rounded-xl text-sm sm:text-base font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+                />
+                <button
+                  type="submit"
+                  class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-md shadow-emerald-600/25 transition cursor-pointer active:scale-95 shrink-0"
+                >
+                  Tekshirish ✓
+                </button>
+              </form>
+
+              <div id="helper-chips-row" class="mt-3 flex flex-wrap items-center gap-1.5"></div>
+              <div id="practice-feedback" class="hidden mt-3.5 p-3.5 rounded-xl text-xs sm:text-sm font-semibold"></div>
+            </div>
+          </div>
+
+          <!-- MODE D: TEZKOR TEST (SINGLE LESSON QUIZ) -->
+          <div id="mode-panel-quiz" class="hidden space-y-4">
+            <div class="rounded-2xl bg-slate-100/85 dark:bg-slate-800/55 border border-slate-200/70 dark:border-slate-700/60 p-5">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-500">
+                  🎯 Tezkor sinov savoli
+                </span>
+                <button
+                  id="lesson-quiz-audio-btn"
+                  type="button"
+                  class="px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-600 dark:text-indigo-300 transition cursor-pointer"
+                >
+                  🔊 Savolni eshitish
+                </button>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-1">Quyidagi iboraning o'zbekcha tarjimasini toping:</p>
+              <div id="lesson-quiz-question" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-4">
+                Hello
+              </div>
+              <div id="lesson-quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+              <div id="lesson-quiz-feedback" class="hidden mt-3.5 p-3 rounded-xl text-xs sm:text-sm font-bold"></div>
+            </div>
+          </div>
+
+          <!-- Prev / Next Lesson Footer -->
+          <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center justify-between gap-3">
+            <button
+              id="prev-lesson-btn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition flex items-center gap-1.5 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            >
+              <span>←</span>
+              <span>Oldingi dars</span>
+            </button>
+
+            <div class="text-xs font-extrabold text-slate-500 dark:text-slate-400">
+              <span id="nav-position-text">1 / 100</span>
+            </div>
+
+            <button
+              id="next-lesson-btn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25 transition flex items-center gap-1.5 cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            >
+              <span>Keyingi dars</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: LUG'AT / TAKRORLASH & GLOBAL MINI QUIZ ==================== -->
+    <section id="view-review" class="hidden space-y-6 animate-pop-in">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Global Mini Quiz Arena -->
+        <div class="lg:col-span-6 glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-5 sm:p-7 shadow-xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
+                🎯 PRO Aralash Mini-Test
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                3 ta tildan tasodifiy savollar bilan xotirangizni sinang (+20 XP).
+              </p>
+            </div>
+            <select
+              id="global-quiz-lang-select"
+              aria-label="Test tili"
+              class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer"
+            >
+              <option value="all">🌍 Barcha tillar</option>
+              <option value="en">🇬🇧 Ingliz tili</option>
+              <option value="ru">🇷🇺 Rus tili</option>
+              <option value="zh">🇨🇳 Xitoy tili</option>
+            </select>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-indigo-500/10 via-cyan-500/10 to-emerald-500/10 border border-indigo-500/25 p-5 mb-4">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span id="gq-lang-badge" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-600 dark:text-indigo-300">
+                🇬🇧 Ingliz tili
+              </span>
+              <button
+                id="gq-speak-btn"
+                type="button"
+                class="px-3 py-1.5 rounded-xl text-xs font-bold bg-white/80 dark:bg-slate-800 hover:bg-indigo-500/20 transition cursor-pointer"
+              >
+                🔊 Eshitish
+              </button>
+            </div>
+            <div id="gq-question" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white my-2">
+              Hello
+            </div>
+            <div id="gq-pronunciation" class="text-xs font-semibold text-indigo-600 dark:text-cyan-400">
+              [xelou]
+            </div>
+          </div>
+
+          <div id="gq-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4"></div>
+
+          <div class="flex items-center justify-between gap-3">
+            <span id="gq-score-label" class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
+              To'g'ri javoblar: 0
+            </span>
+            <button
+              id="gq-next-btn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-bold transition cursor-pointer"
+            >
+              Keyingi savol →
+            </button>
+          </div>
+        </div>
+
+        <!-- Memorized Vocabulary Bank -->
+        <div class="lg:col-span-6 glass-panel bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-5 sm:p-7 shadow-xl">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
+                📚 Yodlangan lug'at banki
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                Siz yodlagan barcha so'z va iboralar ro'yxati.
+              </p>
+            </div>
+            <span id="mastered-bank-count" class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">
+              0 ta so'z
+            </span>
+          </div>
+
+          <div id="mastered-bank-list" class="space-y-2.5 max-h-[430px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    /**
+     * =========================================================================
+     * 100 COMPLETE LESSONS (34 ENGLISH, 33 RUSSIAN, 33 CHINESE)
+     * =========================================================================
+     */
+    const LESSONS = [
+      // ==================== ENGLISH LESSONS (1 - 34) ====================
+      { id: 1, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Salomlashuv', target: 'Hello', altAnswers: ['hi', 'hello!'], pronunciation: '[xelou]', uz: 'Salom', tip: 'Har qanday vaziyatda ishlatiladigan universal salomlashuv.', exampleTarget: 'Hello! Nice to meet you.', exampleTranslit: '[xelou! nays tu miit yu]', exampleUz: 'Salom! Siz bilan tanishganimdan xursandman.' },
+      { id: 2, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Salomlashuv', target: 'Good morning', pronunciation: '[gud morning]', uz: 'Xayrli tong', tip: 'Taxminan tushgacha (12:00 gacha) aytiladi.', exampleTarget: 'Good morning, everyone!', exampleTranslit: '[gud morning, evriuan]', exampleUz: 'Xayrli tong, barchaga!' },
+      { id: 3, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Salomlashuv', target: 'Good evening', pronunciation: '[gud ivning]', uz: 'Xayrli kech', tip: 'Kechki payt salomlashish uchun ishlatiladi.', exampleTarget: 'Good evening, how was your day?', exampleTranslit: '[gud ivning, xau uoz yor dey]', exampleUz: 'Xayrli kech, kuningiz qanday o‘tdi?' },
+      { id: 4, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Xayrlashuv', target: 'Goodbye', altAnswers: ['bye', 'good bye'], pronunciation: '[gudbay]', uz: 'Xayr / Xayr sog‘ bo‘ling', tip: 'Qisqacha "Bye" deb ham aytish mumkin.', exampleTarget: 'Goodbye, see you tomorrow!', exampleTranslit: '[gudbay, sii yu tumarou]', exampleUz: 'Xayr, ertaga ko‘rishguncha!' },
+      { id: 5, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Xushmuomalalik', target: 'Thank you', altAnswers: ['thanks'], pronunciation: '[senk yu]', uz: 'Rahmat', tip: '"th" tovushi til uchini tishlar orasiga qo‘yib talaffuz qilinadi.', exampleTarget: 'Thank you so much for your help.', exampleTranslit: '[senk yu sou mach for yor xelp]', exampleUz: 'Yordamingiz uchun katta rahmat.' },
+      { id: 6, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Xushmuomalalik', target: 'Please', pronunciation: '[pliiz]', uz: 'Iltimos', tip: 'So‘rov va iltimoslarni muloyim qilish uchun ishlatiladi.', exampleTarget: 'Please help me with this.', exampleTranslit: '[pliiz xelp mii uiz zis]', exampleUz: 'Iltimos, menga bunda yordam bering.' },
+      { id: 7, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Uzr so‘rash', target: 'Sorry', altAnswers: ["i'm sorry", 'im sorry'], pronunciation: '[sori]', uz: 'Kechirasiz / Uzr', tip: 'Kichik xato yoki bezovta qilganda aytiladi.', exampleTarget: 'Sorry, I am late.', exampleTranslit: '[sori, ay em leyt]', exampleUz: 'Kechirasiz, men kechikdim.' },
+      { id: 8, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Tanishuv', target: 'My name is', pronunciation: '[may neym iz]', uz: 'Mening ismim...', tip: 'Ismingizni aytishda boshlang‘ich tayanch ibora.', exampleTarget: 'My name is Aziz.', exampleTranslit: '[may neym iz aziz]', exampleUz: 'Mening ismim Aziz.' },
+      { id: 9, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Hol-ahvol', target: 'How are you?', altAnswers: ['how are you'], pronunciation: '[xau ar yu]', uz: 'Ishlaringiz qalay?', tip: 'Suhbat boshlashning eng keng tarqalgan usuli.', exampleTarget: 'Hi! How are you feeling today?', exampleTranslit: '[xay! xau ar yu fiiling tudey]', exampleUz: 'Salom! Bugun o‘zingizni qanday his qilyapsiz?' },
+      { id: 10, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Hol-ahvol', target: 'I am fine', altAnswers: ["i'm fine", 'im fine', 'fine'], pronunciation: '[ay em fayn]', uz: 'Men yaxshiman', tip: 'Javob sifatida qisqacha "Fine, thanks!" ham deyiladi.', exampleTarget: 'I am fine, thank you.', exampleTranslit: '[ay em fayn, senk yu]', exampleUz: 'Men yaxshiman, rahmat.' },
+      { id: 11, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Tasdiq / Inkor', target: 'Yes', pronunciation: '[yes]', uz: 'Ha', tip: 'Tasdiqlash uchun ishlatiladi.', exampleTarget: 'Yes, I understand.', exampleTranslit: '[yes, ay anderstend]', exampleUz: 'Ha, men tushundim.' },
+      { id: 12, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Tasdiq / Inkor', target: 'No', pronunciation: '[nou]', uz: 'Yo‘q', tip: 'Rad etish yoki inkor qilish uchun.', exampleTarget: 'No, thank you.', exampleTranslit: '[nou, senk yu]', exampleUz: 'Yo‘q, rahmat.' },
+      { id: 13, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Tushunish', target: 'I do not understand', altAnswers: ["i don't understand", 'i dont understand'], pronunciation: '[ay du not anderstend]', uz: 'Men tushunmayapman', tip: 'O‘rganish jarayonida juda foydali ibora.', exampleTarget: 'Sorry, I do not understand this word.', exampleTranslit: '[sori, ay du not anderstend zis uord]', exampleUz: 'Kechirasiz, bu so‘zni tushunmayapman.' },
+      { id: 14, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Yordam', target: 'Can you help me?', altAnswers: ['can you help me'], pronunciation: '[ken yu xelp mii]', uz: 'Menga yordam bera olasizmi?', tip: 'Muloyim yordam so‘rash shakli.', exampleTarget: 'Can you help me find the station?', exampleTranslit: '[ken yu xelp mii faynd zis steyshn]', exampleUz: 'Bekatni topishda menga yordam bera olasizmi?' },
+      { id: 15, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Narx', target: 'How much is this?', altAnswers: ['how much is this'], pronunciation: '[xau mach iz zis]', uz: 'Bu qancha turadi?', tip: 'Do‘kon va bozorlarda asosiy savol.', exampleTarget: 'Excuse me, how much is this book?', exampleTranslit: '[ikskyuz mii, xau mach iz zis buk]', exampleUz: 'Kechirasiz, bu kitob qancha turadi?' },
+      { id: 16, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Yo‘nalish', target: 'Where is the station?', altAnswers: ['where is the station'], pronunciation: '[ueer iz zis steyshn]', uz: 'Bekat qayerda?', tip: '"Where is..." — "...qayerda?" degan so‘roq qolipi.', exampleTarget: 'Where is the train station?', exampleTranslit: '[ueer iz zis treyn steyshn]', exampleUz: 'Poyezd bekati qayerda?' },
+      { id: 17, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Oziq-ovqat', target: 'Water', pronunciation: '[uoter]', uz: 'Suv', tip: 'Kundalik eng zarur so‘zlardan biri.', exampleTarget: 'A glass of cold water, please.', exampleTranslit: '[e glas ov kould uoter, pliiz]', exampleUz: 'Iltimos, bir stakan sovuq suv.' },
+      { id: 18, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Oziq-ovqat', target: 'Coffee', pronunciation: '[kofi]', uz: 'Kofe', tip: 'Kafe va restoranlarda buyurtma berishda ishlatiladi.', exampleTarget: 'I would like a cup of coffee.', exampleTranslit: '[ay uud layk e kap ov kofi]', exampleUz: 'Men bir finjon kofe xohlayman.' },
+      { id: 19, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Vaqt', target: 'Today', pronunciation: '[tudey]', uz: 'Bugun', tip: 'Zamonni bildiruvchi muhim so‘z.', exampleTarget: 'Today is a sunny day.', exampleTranslit: '[tudey iz e sani dey]', exampleUz: 'Bugun quyoshli kun.' },
+      { id: 20, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Vaqt', target: 'Tomorrow', pronunciation: '[tumarou]', uz: 'Ertaga', tip: 'Kelasi zamon gaplarida ko‘p uchraydi.', exampleTarget: 'We have a lesson tomorrow.', exampleTranslit: '[ui xev e lesn tumarou]', exampleUz: 'Ertaga bizda dars bor.' },
+      { id: 21, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Sifat', target: 'Good', pronunciation: '[gud]', uz: 'Yaxshi', tip: 'Ijobiy baho berishda ishlatiladi.', exampleTarget: 'This is a very good idea.', exampleTranslit: '[zis iz e veri gud aydia]', exampleUz: 'Bu juda yaxshi g‘oya.' },
+      { id: 22, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Sifat', target: 'Big', pronunciation: '[big]', uz: 'Katta', tip: 'O‘lchamni ifodalovchi asosiy sifat.', exampleTarget: 'They live in a big city.', exampleTranslit: '[zey liv in e big siti]', exampleUz: 'Ular katta shaharda yashashadi.' },
+      { id: 23, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Sifat', target: 'Small', pronunciation: '[smol]', uz: 'Kichik', tip: '"Big" so‘zining antonimi.', exampleTarget: 'I have a small notebook.', exampleTranslit: '[ay xev e smol noutbuk]', exampleUz: 'Menda kichik daftar bor.' },
+      { id: 24, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'O‘qish', target: 'Book', pronunciation: '[buk]', uz: 'Kitob', tip: 'Qisqa "u" tovushi bilan aytiladi.', exampleTarget: 'I am reading an interesting book.', exampleTranslit: '[ay em riiding en intresting buk]', exampleUz: 'Men qiziqarli kitob o‘qiyapman.' },
+      { id: 25, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'O‘qish', target: 'Learn', pronunciation: '[lorn]', uz: 'O‘rganmoq', tip: 'Til o‘rganishda eng ko‘p ishlatiladigan fe’l.', exampleTarget: 'I want to learn English.', exampleTranslit: '[ay uont tu lorn inglish]', exampleUz: 'Men ingliz tilini o‘rganishni xohlayman.' },
+      { id: 26, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Harakat', target: 'Speak slowly', altAnswers: ['speak slowly please'], pronunciation: '[spiik slouliy]', uz: 'Sekinroq gapiring', tip: 'Suhbatdoshdan sekinroq gapirishni so‘rash.', exampleTarget: 'Please speak slowly, I am a beginner.', exampleTranslit: '[pliiz spiik slouliy, ay em e biginer]', exampleUz: 'Iltimos, sekinroq gapiring, men yangi boshlovchiman.' },
+      { id: 27, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Oila', target: 'Family', pronunciation: '[femili]', uz: 'Oila', tip: 'Yaqinlar haqida gapirganda ishlatiladi.', exampleTarget: 'My family is very supportive.', exampleTranslit: '[may femili iz veri saportiv]', exampleUz: 'Oilam menga doim tayanch.' },
+      { id: 28, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Do‘stlik', target: 'Friend', pronunciation: '[frend]', uz: 'Do‘st', tip: 'Oxirgi "d" aniq talaffuz qilinadi.', exampleTarget: 'He is my best friend.', exampleTranslit: '[xii iz may best frend]', exampleUz: 'U mening eng yaqin do‘stim.' },
+      { id: 29, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Sayohat', target: 'Airport', pronunciation: '[eerport]', uz: 'Aeroport', tip: 'Safar va parvoz mavzusidagi so‘z.', exampleTarget: 'We are going to the airport.', exampleTranslit: '[ui ar gouing tu zi eerport]', exampleUz: 'Biz aeroportga ketyapmiz.' },
+      { id: 30, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Sayohat', target: 'Ticket', pronunciation: '[tikit]', uz: 'Chipta', tip: 'Samolyot, poyezd yoki kino chiptasi.', exampleTarget: 'I have a train ticket.', exampleTranslit: '[ay xev e treyn tikit]', exampleUz: 'Menda poyezd chiptasi bor.' },
+      { id: 31, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Minnetdorlik', target: 'You are welcome', altAnswers: ["you're welcome", 'your welcome', 'welcome'], pronunciation: '[yu ar uelkam]', uz: 'Arzimaydi / Marhamat', tip: '"Thank you" ga javob sifatida aytiladi.', exampleTarget: 'You are welcome! Happy to help.', exampleTranslit: '[yu ar uelkam! xeppi tu xelp]', exampleUz: 'Arzimaydi! Yordam berganimdan xursandman.' },
+      { id: 32, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Istak', target: 'I want water', pronunciation: '[ay uont uoter]', uz: 'Men suv xohlayman', tip: '"I want + ot" qolipi orqali narsa so‘rash.', exampleTarget: 'I want water and bread, please.', exampleTranslit: '[ay uont uoter end bred, pliiz]', exampleUz: 'Iltimos, men suv va non xohlayman.' },
+      { id: 33, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Maqtov', target: 'Well done', pronunciation: '[uel dan]', uz: 'Barakalla / Zo‘r', tip: 'Kimdir biror ishni yaxshi bajarganda aytiladi.', exampleTarget: 'Well done! Your pronunciation is great.', exampleTranslit: '[uel dan! yor pranansieyshn iz greyt]', exampleUz: 'Barakalla! Talaffuzingiz ajoyib.' },
+      { id: 34, lang: 'en', langName: '🇬🇧 Ingliz tili', speechLang: 'en-US', topic: 'Kelajak', target: 'See you soon', pronunciation: '[sii yu suun]', uz: 'Tez orada ko‘rishguncha', tip: 'Yaqinda yana uchrashish umidida aytiladi.', exampleTarget: 'Take care and see you soon!', exampleTranslit: '[teyk keer end sii yu suun]', exampleUz: 'O‘zingizni ehtiyot qiling va tez orada ko‘rishguncha!' },
+
+      // ==================== RUSSIAN LESSONS (35 - 67) ====================
+      { id: 35, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Salomlashuv', target: 'Привет', pronunciation: '[privet]', uz: 'Salom', tip: 'Do‘stlar va tengdoshlar bilan norasmiy salomlashuv.', exampleTarget: 'Привет! Как дела?', exampleTranslit: '[privet! kak dela?]', exampleUz: 'Salom! Ishlar qalay?' },
+      { id: 36, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Salomlashuv', target: 'Здравствуйте', pronunciation: '[zdrastvuyte]', uz: 'Assalomu alaykum / Salom (hurmat bilan)', tip: 'Kattalar, ustozlar va notanish insonlarga aytiladi.', exampleTarget: 'Здравствуйте, меня зовут Dilshod.', exampleTranslit: '[zdrastvuyte, menya zavut Dilshod]', exampleUz: 'Assalomu alaykum, mening ismim Dilshod.' },
+      { id: 37, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Salomlashuv', target: 'Доброе утро', pronunciation: '[dobroye utro]', uz: 'Xayrli tong', tip: 'Ertalabki salomlashuv iborasi.', exampleTarget: 'Доброе утро! Хорошего дня.', exampleTranslit: '[dobroye utro! xoroshevo dnya]', exampleUz: 'Xayrli tong! Kuningiz xayrli o‘tsin.' },
+      { id: 38, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Xayrlashuv', target: 'До свидания', pronunciation: '[da svidaniya]', uz: 'Xayr / Ko‘rishguncha', tip: 'Rasmiy va kundalik xayrlashuv.', exampleTarget: 'До свидания, до завтра!', exampleTranslit: '[da svidaniya, da zavtra!]', exampleUz: 'Xayr, ertagacha!' },
+      { id: 39, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Xushmuomalalik', target: 'Спасибо', pronunciation: '[spasibo]', uz: 'Rahmat', tip: 'Minnetdorlik bildirishning eng asosiy so‘zi.', exampleTarget: 'Спасибо большое за помощь!', exampleTranslit: '[spasibo bolshoye za pomosh]', exampleUz: 'Yordam uchun katta rahmat!' },
+      { id: 40, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Xushmuomalalik', target: 'Пожалуйста', pronunciation: '[pajalusta]', uz: 'Iltimos / Arzimaydi', tip: 'Ham iltimos, ham "arzimaydi" ma’nosida keladi.', exampleTarget: 'Пожалуйста, помогите мне.', exampleTranslit: '[pajalusta, pamagite mne]', exampleUz: 'Iltimos, menga yordam bering.' },
+      { id: 41, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Uzr so‘rash', target: 'Извините', pronunciation: '[izvinite]', uz: 'Kechirasiz', tip: 'E’tibor tortish yoki uzr so‘rashda ishlatiladi.', exampleTarget: 'Извините, который час?', exampleTranslit: '[izvinite, katoriy chas?]', exampleUz: 'Kechirasiz, soat necha bo‘ldi?' },
+      { id: 42, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Tanishuv', target: 'Меня зовут', pronunciation: '[menya zavut]', uz: 'Mening ismim...', tip: 'O‘zni tanishtirishda asosiy ibora.', exampleTarget: 'Меня зовут Madina.', exampleTranslit: '[menya zavut Madina]', exampleUz: 'Mening ismim Madina.' },
+      { id: 43, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Hol-ahvol', target: 'Как дела?', altAnswers: ['как дела'], pronunciation: '[kak dela?]', uz: 'Ishlar qalay?', tip: 'Suhbatni boshlash uchun juda qulay savol.', exampleTarget: 'Привет, как дела на работе?', exampleTranslit: '[privet, kak dela na rabote?]', exampleUz: 'Salom, ishda ishlar qalay?' },
+      { id: 44, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Hol-ahvol', target: 'Хорошо', pronunciation: '[xarasho]', uz: 'Yaxshi', tip: '"Как дела?" savoliga eng ko‘p beriladigan javob.', exampleTarget: 'Всё хорошо, спасибо.', exampleTranslit: '[fsyo xarasho, spasibo]', exampleUz: 'Hammasi yaxshi, rahmat.' },
+      { id: 45, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Tasdiq / Inkor', target: 'Да', pronunciation: '[da]', uz: 'Ha', tip: 'Qisqa va aniq tasdiq so‘zi.', exampleTarget: 'Да, я согласен.', exampleTranslit: '[da, ya saglasen]', exampleUz: 'Ha, men roziman.' },
+      { id: 46, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Tasdiq / Inkor', target: 'Нет', pronunciation: '[net]', uz: 'Yo‘q', tip: 'Inkor yoki rad javobi.', exampleTarget: 'Нет, сегодня не могу.', exampleTranslit: '[net, sevodnya ne magu]', exampleUz: 'Yo‘q, bugun bora olmayman.' },
+      { id: 47, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Tushunish', target: 'Я не понимаю', pronunciation: '[ya ne panimayu]', uz: 'Men tushunmayapman', tip: 'Tushunmagan paytda darhol ishlatish mumkin.', exampleTarget: 'Простите, я не понимаю по-русски.', exampleTranslit: '[prastite, ya ne panimayu pa-russki]', exampleUz: 'Kechirasiz, men ruschani tushunmayapman.' },
+      { id: 48, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Yordam', target: 'Помогите пожалуйста', altAnswers: ['помогите, пожалуйста'], pronunciation: '[pamagite pajalusta]', uz: 'Iltimos, yordam bering', tip: 'Yordam so‘rashning muloyim shakli.', exampleTarget: 'Помогите пожалуйста найти выход.', exampleTranslit: '[pamagite pajalusta nayti vixod]', exampleUz: 'Iltimos, chiqish yo‘lini topishga yordam bering.' },
+      { id: 49, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Narx', target: 'Сколько это стоит?', altAnswers: ['сколько это стоит'], pronunciation: '[skolko eta stoit?]', uz: 'Bu qancha turadi?', tip: 'Narxni so‘rash uchun asosiy ibora.', exampleTarget: 'Сколько это стоит в суммах?', exampleTranslit: '[skolko eta stoit v sumax?]', exampleUz: 'Bu so‘mda qancha turadi?' },
+      { id: 50, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Yo‘nalish', target: 'Где метро?', altAnswers: ['где метро'], pronunciation: '[gde metro?]', uz: 'Metro qayerda?', tip: '"Где...?" — "...qayerda?" degan so‘roq so‘zi.', exampleTarget: 'Подскажите, где метро?', exampleTranslit: '[padskajite, gde metro?]', exampleUz: 'Aytib yuboring, metro qayerda?' },
+      { id: 51, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Oziq-ovqat', target: 'Вода', pronunciation: '[vada]', uz: 'Suv', tip: 'Urg‘u ikkinchi bo‘g‘inga ("а") tushadi.', exampleTarget: 'Дайте, пожалуйста, бутылку воды.', exampleTranslit: '[dayte, pajalusta, butilku vadi]', exampleUz: 'Iltimos, bir shisha suv bering.' },
+      { id: 52, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Oziq-ovqat', target: 'Чай', pronunciation: '[chay]', uz: 'Choy', tip: 'Qisqa va oson yodlanadigan so‘z.', exampleTarget: 'Я люблю зелёный чай.', exampleTranslit: '[ya lyublyu zelyoniy chay]', exampleUz: 'Men ko‘k choyni yaxshi ko‘raman.' },
+      { id: 53, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Vaqt', target: 'Сегодня', pronunciation: '[sevodnya]', uz: 'Bugun', tip: 'Yozilishida "г" harfi "в" kabi o‘qiladi.', exampleTarget: 'Сегодня отличная погода.', exampleTranslit: '[sevodnya atlichnaya pagoda]', exampleUz: 'Bugun ob-havo ajoyib.' },
+      { id: 54, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Vaqt', target: 'Завтра', pronunciation: '[zavtra]', uz: 'Ertaga', tip: 'Kelasi rejalarda ishlatiladi.', exampleTarget: 'Завтра мы идём в школу.', exampleTranslit: '[zavtra mi idyom v shkolu]', exampleUz: 'Ertaga biz maktabga boramiz.' },
+      { id: 55, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Sifat', target: 'Большой', pronunciation: '[balshoy]', uz: 'Katta', tip: 'Katta hajm yoki ahamiyatni bildiradi.', exampleTarget: 'У нас большой дом.', exampleTranslit: '[u nas balshoy dom]', exampleUz: 'Bizning katta uyimiz bor.' },
+      { id: 56, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Sifat', target: 'Маленький', pronunciation: '[malenkiy]', uz: 'Kichkina', tip: '"Большой" so‘zining qarama-qarshi ma’nosi.', exampleTarget: 'Маленький щенок играет.', exampleTranslit: '[malenkiy shchenok igrayet]', exampleUz: 'Kichkina kuchukcha o‘ynayapti.' },
+      { id: 57, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'O‘qish', target: 'Книга', pronunciation: '[kniga]', uz: 'Kitob', tip: 'O‘qish va bilim mavzusidagi so‘z.', exampleTarget: 'Я читаю интересную книгу.', exampleTranslit: '[ya chitayu interesnuyu knigu]', exampleUz: 'Men qiziqarli kitob o‘qiyapman.' },
+      { id: 58, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'O‘qish', target: 'Учить', pronunciation: '[uchit]', uz: 'O‘rganmoq / O‘qimoq', tip: 'Til yoki fan o‘rganishda qo‘llaniladi.', exampleTarget: 'Я хочу учить русский язык.', exampleTranslit: '[ya xachu uchit russkiy yazik]', exampleUz: 'Men rus tilini o‘rganishni xohlayman.' },
+      { id: 59, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Harakat', target: 'Говорите медленнее', altAnswers: ['говорите медленнее пожалуйста'], pronunciation: '[gavarite medlenneye]', uz: 'Sekinroq gapiring', tip: 'Suhbatdoshdan tezligini pasaytirishni so‘rash.', exampleTarget: 'Говорите медленнее, пожалуйста.', exampleTranslit: '[gavarite medlenneye, pajalusta]', exampleUz: 'Iltimos, sekinroq gapiring.' },
+      { id: 60, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Oila', target: 'Семья', pronunciation: '[semya]', uz: 'Oila', tip: 'Yumshoq belgi ("ь") "ya" tovushini yumshatadi.', exampleTarget: 'Моя семья живёт в Ташкенте.', exampleTranslit: '[maya semya jivyot v Tashkente]', exampleUz: 'Oilam Toshkentda yashaydi.' },
+      { id: 61, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Do‘stlik', target: 'Друг', pronunciation: '[drug]', uz: 'Do‘st', tip: 'Ko‘plik shakli "друзья" (druzya).', exampleTarget: 'Он мой хороший друг.', exampleTranslit: '[on moy xaroshiy drug]', exampleUz: 'U mening yaxshi do‘stim.' },
+      { id: 62, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Sayohat', target: 'Вокзал', pronunciation: '[vakzal]', uz: 'Vokzal', tip: 'Poyezd va shaharlararo transport bekati.', exampleTarget: 'Мы едем на вокзал.', exampleTranslit: '[mi yedem na vakzal]', exampleUz: 'Biz vokzalga ketyapmiz.' },
+      { id: 63, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Sayohat', target: 'Билет', pronunciation: '[bilet]', uz: 'Chipta', tip: 'Transport yoki tadbir chiptasi.', exampleTarget: 'У меня есть билет.', exampleTranslit: '[u menya yest bilet]', exampleUz: 'Menda chipta bor.' },
+      { id: 64, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Minnetdorlik', target: 'Не за что', pronunciation: '[ne za shto]', uz: 'Arzimaydi', tip: 'Minnetdorlikka javob berishning tabiiy usuli.', exampleTarget: 'Спасибо! — Не за что.', exampleTranslit: '[spasibo! — ne za shto]', exampleUz: 'Rahmat! — Arzimaydi.' },
+      { id: 65, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Istak', target: 'Я хочу воды', pronunciation: '[ya xachu vadi]', uz: 'Men suv xohlayman', tip: '"Я хочу..." — "Men xohlayman..." degan ibora.', exampleTarget: 'Я хочу воды и хлеба.', exampleTranslit: '[ya xachu vadi i xleba]', exampleUz: 'Men suv va non xohlayman.' },
+      { id: 66, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Maqtov', target: 'Молодец', pronunciation: '[maladyets]', uz: 'Barakalla / Qoyil', tip: 'Maqtash va rag‘batlantirish so‘zi.', exampleTarget: 'Молодец! Ты всё сделал правильно.', exampleTranslit: '[maladyets! ti fsyo sdelal pravilno]', exampleUz: 'Barakalla! Sen hammasini to‘g‘ri bajarding.' },
+      { id: 67, lang: 'ru', langName: '🇷🇺 Rus tili', speechLang: 'ru-RU', topic: 'Kelajak', target: 'До скорой встречи', pronunciation: '[da skoroy vstrechi]', uz: 'Tez orada ko‘rishguncha', tip: 'Samimiy va iliq xayrlashuv.', exampleTarget: 'Пока, до скорой встречи!', exampleTranslit: '[paka, da skoroy vstrechi!]', exampleUz: 'Xayr, tez orada ko‘rishguncha!' },
+
+      // ==================== CHINESE LESSONS (68 - 100) ====================
+      { id: 68, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Salomlashuv', target: '你好', altAnswers: ['ni hao', 'nihao'], pronunciation: 'nǐ hǎo [ni xao]', uz: 'Salom', tip: 'Ikki past-ko‘tariluvchi ohang yonma-yon kelganda birinchisi ikkinchi ohangdek eshitiladi.', exampleTarget: '你好！很高兴认识你。', exampleTranslit: 'nǐ hǎo! hěn gāoxìng rènshi nǐ [ni xao! xen gaosing jenshi ni]', exampleUz: 'Salom! Siz bilan tanishganimdan juda xursandman.' },
+      { id: 69, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Salomlashuv', target: '早上好', altAnswers: ['zao shang hao', 'zaoshanghao'], pronunciation: 'zǎoshang hǎo [zaoshang xao]', uz: 'Xayrli tong', tip: 'Ertalab ishlatiladigan tabrik.', exampleTarget: '早上好，老师！', exampleTranslit: 'zǎoshang hǎo, lǎoshī! [zaoshang xao, laoshi!]', exampleUz: 'Xayrli tong, ustoz!' },
+      { id: 70, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Salomlashuv', target: '晚上好', altAnswers: ['wan shang hao', 'wanshanghao'], pronunciation: 'wǎnshang hǎo [uanshang xao]', uz: 'Xayrli kech', tip: 'Kechki salomlashuv ifodasi.', exampleTarget: '晚上好，欢迎光临！', exampleTranslit: 'wǎnshang hǎo, huānyíng guānglín! [uanshang xao, xuanying guanglin!]', exampleUz: 'Xayrli kech, xush kelibsiz!' },
+      { id: 71, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Xayrlashuv', target: '再见', altAnswers: ['zai jian', 'zaijian'], pronunciation: 'zàijiàn [zayjian]', uz: 'Xayr / Ko‘rishguncha', tip: '"Zài" — yana, "jiàn" — ko‘rishmoq.', exampleTarget: '再见，明天见！', exampleTranslit: 'zàijiàn, míngtiān jiàn! [zayjian, mingtyan jian!]', exampleUz: 'Xayr, ertaga ko‘rishamiz!' },
+      { id: 72, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Xushmuomalalik', target: '谢谢', altAnswers: ['xie xie', 'xiexie'], pronunciation: 'xièxie [syeysye]', uz: 'Rahmat', tip: 'Xitoy tilida minnetdorlik bildirishning asosiy so‘zi.', exampleTarget: '谢谢你的帮助！', exampleTranslit: 'xièxie nǐ de bāngzhù! [syeysye ni de bangju!]', exampleUz: 'Yordamingiz uchun rahmat!' },
+      { id: 73, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Xushmuomalalik', target: '请', altAnswers: ['qing'], pronunciation: 'qǐng [ching]', uz: 'Iltimos / Marhamat', tip: 'Taklif va iltimoslarda ishlatiladi.', exampleTarget: '请进，请坐。', exampleTranslit: 'qǐng jìn, qǐng zuò. [ching jin, ching zuo]', exampleUz: 'Marhamat kiring, marhamat o‘tiring.' },
+      { id: 74, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Uzr so‘rash', target: '对不起', altAnswers: ['dui bu qi', 'duibuqi'], pronunciation: 'duìbuqǐ [dueybu chi]', uz: 'Kechirasiz', tip: 'Xato yoki noqulaylik uchun uzr so‘rash.', exampleTarget: '对不起，我来晚了。', exampleTranslit: 'duìbuqǐ, wǒ lái wǎn le. [dueybu chi, uo lay uan le]', exampleUz: 'Kechirasiz, men kechikib keldim.' },
+      { id: 75, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Tanishuv', target: '我叫', altAnswers: ['wo jiao', 'wojiao'], pronunciation: 'wǒ jiào [uo jyao]', uz: 'Mening ismim...', tip: 'Ortda ism qo‘shib aytiladi: 我叫... (Wǒ jiào...).', exampleTarget: '我叫阿зиз。', exampleTranslit: 'wǒ jiào Āzīzī [uo jyao Aziz]', exampleUz: 'Mening ismim Aziz.' },
+      { id: 76, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Hol-ahvol', target: '你好吗？', altAnswers: ['你好吗', 'ni hao ma', 'nihaoma'], pronunciation: 'nǐ hǎo ma? [ni xao ma?]', uz: 'Ishlaringiz qalay?', tip: '"吗 (ma)" yuklamasi darak gapni so‘roqqa aylantiradi.', exampleTarget: '你好吗？最近怎么样？', exampleTranslit: 'nǐ hǎo ma? zuìjìn zěnmeyàng? [ni xao ma? zueyjin zenmeyang?]', exampleUz: 'Ishlaringiz qalay? Yaqinda qanday yuribsiz?' },
+      { id: 77, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Hol-ahvol', target: '我很好', altAnswers: ['wo hen hao', 'wohenhao'], pronunciation: 'wǒ hěn hǎo [uo xen xao]', uz: 'Men juda yaxshiman', tip: '"Hěn" — juda, "hǎo" — yaxshi.', exampleTarget: '我很好，谢谢你。', exampleTranslit: 'wǒ hěn hǎo, xièxie nǐ. [uo xen xao, syeysye ni]', exampleUz: 'Men juda yaxshiman, rahmat.' },
+      { id: 78, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Tasdiq / Inkor', target: '是的', altAnswers: ['shi de', 'shide'], pronunciation: 'shì de [shi de]', uz: 'Ha / Shunday', tip: 'Tasdiqlash ma’nosida keng qo‘llaniladi.', exampleTarget: '是的，我是学生。', exampleTranslit: 'shì de, wǒ shì xuésheng. [shi de, uo shi syuesheng]', exampleUz: 'Ha, men talabaman.' },
+      { id: 79, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Tasdiq / Inkor', target: '不', altAnswers: ['bu'], pronunciation: 'bù [bu]', uz: 'Yo‘q / Emas', tip: 'Inkor yuklamasi.', exampleTarget: '不，我不喝咖啡。', exampleTranslit: 'bù, wǒ bù hē kāfēi. [bu, uo bu xe kafei]', exampleUz: 'Yo‘q, men kofe ichmayman.' },
+      { id: 80, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Tushunish', target: '我不明白', altAnswers: ['wo bu ming bai', 'wobumingbai'], pronunciation: 'wǒ bù míngbai [uo bu mingbay]', uz: 'Men tushunmayapman', tip: '"Míngbai" — tushunmoq.', exampleTarget: '老师，我不明白这句话。', exampleTranslit: 'lǎoshī, wǒ bù míngbai zhè jù huà. [laoshi, uo bu mingbay je ju xua]', exampleUz: 'Ustoz, men bu gapni tushunmayapman.' },
+      { id: 81, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Yordam', target: '请帮帮我', altAnswers: ['qing bang bang wo', 'qingbangbangwo'], pronunciation: 'qǐng bāngbang wǒ [ching bangbang uo]', uz: 'Iltimos, menga yordam bering', tip: '"Bāng" — yordam bermoq.', exampleTarget: '请问，请帮帮我好吗？', exampleTranslit: 'qǐngwèn, qǐng bāngbang wǒ hǎo ma? [chingven, ching bangbang uo xao ma?]', exampleUz: 'Kechirasiz, menga yordam bera olasizmi?' },
+      { id: 82, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Narx', target: '多少钱？', altAnswers: ['多少钱', 'duo shao qian', 'duoshaoqian'], pronunciation: 'duōshao qián? [duoshao chyan?]', uz: 'Qancha pul / Qancha turadi?', tip: '"Duōshao" — qancha, "qián" — pul.', exampleTarget: '这个苹果多少钱？', exampleTranslit: 'zhège píngguǒ duōshao qián? [jege pingguo duoshao chyan?]', exampleUz: 'Bu olma qancha turadi?' },
+      { id: 83, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Yo‘nalish', target: '地铁站在哪儿？', altAnswers: ['地铁站在哪儿', 'di tie zhan zai nar', 'ditiezhanzainar'], pronunciation: 'dìtiězhàn zài nǎr? [ditiyejan zay nar?]', uz: 'Metro bekati qayerda?', tip: '"Nǎr" — qayerda.', exampleTarget: '请问，地铁站在哪儿？', exampleTranslit: 'qǐngwèn, dìtiězhàn zài nǎr? [chingven, ditiyejan zay nar?]', exampleUz: 'Kechirasiz, metro bekati qayerda?' },
+      { id: 84, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Oziq-ovqat', target: '水', altAnswers: ['shui'], pronunciation: 'shuǐ [shuey]', uz: 'Suv', tip: 'Oddiy va muhim so‘z.', exampleTarget: '我要一杯水。', exampleTranslit: 'wǒ yào yì bēi shuǐ. [uo yao yi bey shuey]', exampleUz: 'Men bir stakan suv xohlayman.' },
+      { id: 85, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Oziq-ovqat', target: '茶', altAnswers: ['cha'], pronunciation: 'chá [cha]', uz: 'Choy', tip: 'Xitoy madaniyatida choy juda mashhur.', exampleTarget: '中国茶很好喝。', exampleTranslit: 'Zhōngguó chá hěn hǎohē. [Jungguo cha xen xaoxe]', exampleUz: 'Xitoy choyi juda mazali.' },
+      { id: 86, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Vaqt', target: '今天', altAnswers: ['jin tian', 'jintian'], pronunciation: 'jīntiān [jintyan]', uz: 'Bugun', tip: '"Jīn" — hozirgi/bugungi, "tiān" — kun.', exampleTarget: '今天天气很好。', exampleTranslit: 'jīntiān tiānqì hěn hǎo. [jintyan tyanchi xen xao]', exampleUz: 'Bugun ob-havo juda yaxshi.' },
+      { id: 87, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Vaqt', target: '明天', altAnswers: ['ming tian', 'mingtian'], pronunciation: 'míngtiān [mingtyan]', uz: 'Ertaga', tip: '"Míng" — yorug‘/ertangi, "tiān" — kun.', exampleTarget: '明天我们去学习。', exampleTranslit: 'míngtiān wǒmen qù xuéxí. [mingtyan uomen chu syuesi]', exampleUz: 'Ertaga biz o‘qishga boramiz.' },
+      { id: 88, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Sifat', target: '大', altAnswers: ['da'], pronunciation: 'dà [da]', uz: 'Katta', tip: 'Iyeroglifi odamning qo‘llarini yoyib turgan shakliga o‘xshaydi.', exampleTarget: '这是一座大城市。', exampleTranslit: 'zhè shì yí zuò dà chéngshì. [je shi yi zuo da chengshi]', exampleUz: 'Bu katta shahar.' },
+      { id: 89, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Sifat', target: '小', altAnswers: ['xiao'], pronunciation: 'xiǎo [syao]', uz: 'Kichik', tip: '"Dà" (katta) so‘zining teskarisi.', exampleTarget: '我有一只小猫。', exampleTranslit: 'wǒ yǒu yì zhī xiǎo māo. [uo you yi ji syao mao]', exampleUz: 'Menda kichkina mushukcha bor.' },
+      { id: 90, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'O‘qish', target: '书', altAnswers: ['shu'], pronunciation: 'shū [shu]', uz: 'Kitob', tip: 'Qisqa va aniq talaffuz qilinadi.', exampleTarget: '桌子上有一本书。', exampleTranslit: 'zhuōzi shàng yǒu yì běn shū. [juozi shang you yi ben shu]', exampleUz: 'Stol ustida bitta kitob bor.' },
+      { id: 91, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'O‘qish', target: '学习', altAnswers: ['xue xi', 'xuexi'], pronunciation: 'xuéxí [syuesi]', uz: 'O‘rganmoq / O‘qimoq', tip: 'Til va fan o‘rganishda eng ko‘p ishlatiladigan fe’l.', exampleTarget: '我喜欢学习汉语。', exampleTranslit: 'wǒ xǐhuan xuéxí Hànyǔ. [uo sixuan syuesi Xanyu]', exampleUz: 'Men xitoy tilini o‘rganishni yaxshi ko‘raman.' },
+      { id: 92, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Harakat', target: '请说慢一点', altAnswers: ['请说慢一点', 'qing shuo man yi dian', 'qingshuomanyidian'], pronunciation: 'qǐng shuō màn yìdiǎn [ching shuo man yidyan]', uz: 'Iltimos, sekinroq gapiring', tip: '"Màn" — sekin, "shuō" — gapirmoq.', exampleTarget: '请说慢一点，谢谢。', exampleTranslit: 'qǐng shuō màn yìdiǎn, xièxie. [ching shuo man yidyan, syeysye]', exampleUz: 'Iltimos, sekinroq gapiring, rahmat.' },
+      { id: 93, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Oila', target: '家人', altAnswers: ['jia ren', 'jiaren'], pronunciation: 'jiārén [jyaren]', uz: 'Oila a’zolari / Oila', tip: '"Jiā" — uy/oila, "rén" — odam.', exampleTarget: '我爱我的家人。', exampleTranslit: 'wǒ ài wǒ de jiārén. [uo ay uo de jyaren]', exampleUz: 'Men oilamni sevaman.' },
+      { id: 94, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Do‘stlik', target: '朋友', altAnswers: ['peng you', 'pengyou'], pronunciation: 'péngyou [pengyou]', uz: 'Do‘st', tip: '"Yǒu" so‘zining ikkinchi bo‘g‘ini yengil ohangda o‘qiladi.', exampleTarget: '他是我的好朋友。', exampleTranslit: 'tā shì wǒ de hǎo péngyou. [ta shi uo de xao pengyou]', exampleUz: 'U mening yaxshi do‘stim.' },
+      { id: 95, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Sayohat', target: '机场', altAnswers: ['ji chang', 'jichang'], pronunciation: 'jīchǎng [jichang]', uz: 'Aeroport', tip: 'Samolyot uchish-qo‘nish maydoni/aeroport.', exampleTarget: '我们去机场吧。', exampleTranslit: 'wǒmen qù jīchǎng ba. [uomen chu jichang ba]', exampleUz: 'Keling, aeroportga boraylik.' },
+      { id: 96, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Sayohat', target: '票', altAnswers: ['piao'], pronunciation: 'piào [pyao]', uz: 'Chipta', tip: 'Kirish yoki safar chiptasi.', exampleTarget: '我买了一张票。', exampleTranslit: 'wǒ mǎile yì zhāng piào. [uo mayle yi jang pyao]', exampleUz: 'Men bitta chipta sotib oldim.' },
+      { id: 97, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Minnetdorlik', target: '不客气', altAnswers: ['bu ke qi', 'bukeqi'], pronunciation: 'búkèqi [bu kechi]', uz: 'Arzimaydi', tip: '"Xièxie" (rahmat) ga eng ko‘p beriladigan javob.', exampleTarget: '谢谢！ — 不客气。', exampleTranslit: 'xièxie! — búkèqi. [syeysye! — bu kechi]', exampleUz: 'Rahmat! — Arzimaydi.' },
+      { id: 98, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Istak', target: '我想喝水', altAnswers: ['wo xiang he shui', 'woxiangheshui'], pronunciation: 'wǒ xiǎng hē shuǐ [uo syang xe shuey]', uz: 'Men suv ichishni xohlayman', tip: '"Xiǎng" — xohlamoq, "hē" — ichmoq.', exampleTarget: '我现在想喝水。', exampleTranslit: 'wǒ xiànzài xiǎng hē shuǐ. [uo syanzay syang xe shuey]', exampleUz: 'Men hozir suv ichishni xohlayman.' },
+      { id: 99, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Maqtov', target: '太棒了', altAnswers: ['tai bang le', 'taibangle'], pronunciation: 'tài bàng le [tay bang le]', uz: 'Zo‘r / Ajoyib', tip: 'Quvonch va maqtovni ifodalovchi jonli ibora.', exampleTarget: '你的发音太棒了！', exampleTranslit: 'nǐ de fāyīn tài bàng le! [ni de fayin tay bang le!]', exampleUz: 'Talaffuzingiz juda zo‘r!' },
+      { id: 100, lang: 'zh', langName: '🇨🇳 Xitoy tili', speechLang: 'zh-CN', topic: 'Kelajak', target: '回头见', altAnswers: ['hui tou jian', 'huitoujian'], pronunciation: 'huítóujiàn [xueytoujyan]', uz: 'Tez orada ko‘rishguncha', tip: '100-darslik yakuni: do‘stona xayrlashuv!', exampleTarget: '今天学得很好，回头见！', exampleTranslit: 'jīntiān xué de hěn hǎo, huítóujiàn! [jintyan syue de xen xao, xueytoujyan!]', exampleUz: 'Bugun juda yaxshi o‘rgandingiz, tez orada ko‘rishguncha!' }
+    ];
+
+    /**
+     * =========================================================================
+     * STATE MANAGEMENT & PERSISTENCE
+     * =========================================================================
+     */
+    const STORAGE_KEY = 'poliglot_pro_100_state_v2';
+
+    function getTodayStr() {
+      return new Date().toISOString().slice(0, 10);
+    }
+
+    function getDefaultState() {
+      return {
+        activeNav: 'dashboard', // 'dashboard' | 'en' | 'ru' | 'zh' | 'review'
+        activeMode: 'listen',   // 'listen' | 'flashcard' | 'write' | 'quiz'
+        selectedLessonId: 1,
+        filterStatus: 'all',
+        searchQuery: '',
+        masteredIds: [],
+        practicedIds: [],
+        xp: 0,
+        streakDays: 1,
+        lastActiveDate: getTodayStr(),
+        theme: 'dark',
+        attemptsByLesson: {},
+        hintRevealedByLesson: {},
+        globalQuizScore: 0
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        const state = { ...getDefaultState(), ...parsed };
+
+        const today = getTodayStr();
+        if (state.lastActiveDate && state.lastActiveDate !== today) {
+          const prev = new Date(state.lastActiveDate + 'T00:00:00');
+          const curr = new Date(today + 'T00:00:00');
+          const diff = Math.round((curr - prev) / 86400000);
+          state.streakDays = diff === 1 ? (state.streakDays || 1) + 1 : 1;
+          state.lastActiveDate = today;
+        }
+        return state;
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    let appState = loadState();
+    let isCardFlipped = false;
+    let currentGlobalQuizLesson = null;
+
+    /**
+     * =========================================================================
+     * VISUAL EFFECTS: CONFETTI & TOASTS
+     * =========================================================================
+     */
+    function launchConfetti(originEl) {
+      const colors = ['#6366f1', '#06b6d4', '#10b981', '#f59e0b', '#ec4899'];
+      let cx = window.innerWidth / 2;
+      let cy = window.innerHeight / 2;
+
+      if (originEl && originEl.getBoundingClientRect) {
+        const rect = originEl.getBoundingClientRect();
+        cx = rect.left + rect.width / 2;
+        cy = rect.top + rect.height / 2;
+      }
+
+      for (let i = 0; i < 28; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'confetti-piece';
+        const angle = (Math.PI * 2 * i) / 28 + (Math.random() - 0.5) * 0.4;
+        const velocity = 80 + Math.random() * 140;
+        const tx = Math.cos(angle) * velocity + 'px';
+        const ty = (Math.sin(angle) * velocity - 40) + 'px';
+
+        dot.style.left = cx + 'px';
+        dot.style.top = cy + 'px';
+        dot.style.backgroundColor = colors[i % colors.length];
+        dot.style.setProperty('--tx', tx);
+        dot.style.setProperty('--ty', ty);
+        document.body.appendChild(dot);
+
+        setTimeout(() => dot.remove(), 1200);
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const styles = {
+        success: 'bg-emerald-600/95 text-white border-emerald-400/40',
+        error: 'bg-rose-600/95 text-white border-rose-400/40',
+        warning: 'bg-amber-600/95 text-white border-amber-400/40',
+        info: 'bg-slate-900/95 dark:bg-slate-800/95 text-white border-slate-700'
+      };
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto glass-panel border ${styles[type] || styles.info} px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-bold flex items-center justify-between gap-3 animate-pop-in`;
+      toast.innerHTML = `
+        <span>${escapeHtml(message)}</span>
+        <button type="button" class="opacity-80 hover:opacity-100 font-black px-1 cursor-pointer">✕</button>
+      `;
+
+      const remove = () => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.2s ease';
+        setTimeout(() => toast.remove(), 200);
+      };
+
+      toast.querySelector('button').addEventListener('click', remove);
+      container.appendChild(toast);
+      setTimeout(remove, 3200);
+    }
+
+    /**
+     * =========================================================================
+     * SPEECH SYNTHESIS (NORMAL 1.0x & SLOW 0.65x)
+     * =========================================================================
+     */
+    let speakTimer = null;
+
+    function resetSpeakUI() {
+      if (speakTimer) {
+        clearTimeout(speakTimer);
+        speakTimer = null;
+      }
+      const btn = document.getElementById('speak-target-btn');
+      const icon = document.getElementById('speak-target-icon');
+      const label = document.getElementById('speak-target-label');
+      if (btn) btn.classList.remove('animate-pulse-soft');
+      if (icon) icon.innerHTML = '🔊';
+      if (label) label.textContent = 'Eshitish (1.0x)';
+    }
+
+    function speakText(text, langCode, rate = 1.0, animateMain = false) {
+      if (!('speechSynthesis' in window)) {
+        showToast('Brauzer ovozli sintezni qo‘llab-quvvatlamaydi.', 'warning');
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        resetSpeakUI();
+
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = langCode;
+        utter.rate = rate;
+
+        const voices = window.speechSynthesis.getVoices() || [];
+        const prefix = langCode.split('-')[0].toLowerCase();
+        const match =
+          voices.find(v => v.lang && v.lang.toLowerCase() === langCode.toLowerCase()) ||
+          voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+        if (match) utter.voice = match;
+
+        if (animateMain) {
+          const btn = document.getElementById('speak-target-btn');
+          const icon = document.getElementById('speak-target-icon');
+          const label = document.getElementById('speak-target-label');
+          if (btn) btn.classList.add('animate-pulse-soft');
+          if (icon) icon.innerHTML = '<span class="speaking-bar"></span><span class="speaking-bar"></span><span class="speaking-bar"></span><span class="speaking-bar"></span>';
+          if (label) label.textContent = rate < 1 ? 'Sekin o‘qilmoqda...' : 'O‘qilmoqda...';
+          speakTimer = setTimeout(resetSpeakUI, 4500);
+        }
+
+        utter.onend = resetSpeakUI;
+        utter.onerror = (ev) => {
+          resetSpeakUI();
+          if (ev.error !== 'interrupted' && ev.error !== 'canceled') {
+            showToast(`"${langCode}" ovozi qurilmada topilmadi.`, 'warning');
+          }
+        };
+
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        resetSpeakUI();
+      }
+    }
+
+    /**
+     * =========================================================================
+     * XP, LEVEL BADGES & PROGRESS SYNC
+     * =========================================================================
+     */
+    function awardXP(amount, originEl = null) {
+      appState.xp = (appState.xp || 0) + amount;
+      saveState();
+      updateAllProgressUI();
+
+      const popup = document.getElementById('xp-popup');
+      if (popup) {
+        popup.textContent = `+${amount} XP`;
+        popup.classList.remove('hidden', 'animate-xp-fly');
+        void popup.offsetWidth;
+        popup.classList.add('animate-xp-fly');
+        setTimeout(() => popup.classList.add('hidden'), 1150);
+      }
+      if (originEl) launchConfetti(originEl);
+    }
+
+    function updateAllProgressUI() {
+      const masteredSet = new Set(appState.masteredIds);
+      const totalMastered = masteredSet.size;
+      const totalPct = Math.round((totalMastered / LESSONS.length) * 100);
+
+      // Level Badge logic
+      const levelBadge = document.getElementById('user-level-badge');
+      if (totalMastered >= 70 || appState.xp >= 1500) {
+        levelBadge.textContent = '👑 PRO Master';
+        levelBadge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-600 dark:text-purple-300 border border-purple-500/35';
+      } else if (totalMastered >= 25 || appState.xp >= 450) {
+        levelBadge.textContent = '🚀 O‘rta daraja';
+        levelBadge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-600 dark:text-cyan-300 border border-cyan-500/35';
+      } else {
+        levelBadge.textContent = '🌱 Boshlang‘ich';
+        levelBadge.className = 'text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30';
+      }
+
+      document.getElementById('stat-streak').textContent = `${appState.streakDays || 1} kun`;
+      document.getElementById('stat-xp').textContent = `${appState.xp || 0} XP`;
+      document.getElementById('stat-mastered').textContent = `${totalMastered} / ${LESSONS.length}`;
+
+      // Per-language counts
+      const enDone = LESSONS.filter(l => l.lang === 'en' && masteredSet.has(l.id)).length;
+      const ruDone = LESSONS.filter(l => l.lang === 'ru' && masteredSet.has(l.id)).length;
+      const zhDone = LESSONS.filter(l => l.lang === 'zh' && masteredSet.has(l.id)).length;
+
+      const enPct = Math.round((enDone / 34) * 100);
+      const ruPct = Math.round((ruDone / 33) * 100);
+      const zhPct = Math.round((zhDone / 33) * 100);
+
+      // PRO Nav Menu Progress
+      document.getElementById('nav-badge-all').textContent = `${totalPct}%`;
+      document.getElementById('nav-bar-all').style.width = `${totalPct}%`;
+
+      document.getElementById('nav-badge-en').textContent = `${enDone}/34`;
+      document.getElementById('nav-bar-en').style.width = `${enPct}%`;
+
+      document.getElementById('nav-badge-ru').textContent = `${ruDone}/33`;
+      document.getElementById('nav-bar-ru').style.width = `${ruPct}%`;
+
+      document.getElementById('nav-badge-zh').textContent = `${zhDone}/33`;
+      document.getElementById('nav-bar-zh').style.width = `${zhPct}%`;
+
+      // Dashboard Cards
+      document.getElementById('dash-en-text').textContent = `${enDone} / 34 (${enPct}%)`;
+      document.getElementById('dash-en-bar').style.width = `${enPct}%`;
+
+      document.getElementById('dash-ru-text').textContent = `${ruDone} / 33 (${ruPct}%)`;
+      document.getElementById('dash-ru-bar').style.width = `${ruPct}%`;
+
+      document.getElementById('dash-zh-text').textContent = `${zhDone} / 33 (${zhPct}%)`;
+      document.getElementById('dash-zh-bar').style.width = `${zhPct}%`;
+
+      const contBtn = document.getElementById('continue-last-btn');
+      if (contBtn) {
+        contBtn.textContent = `▶ Oxirgi darsni davom ettirish (#${appState.selectedLessonId})`;
+      }
+    }
+
+    /**
+     * =========================================================================
+     * PRO NAVIGATION MENU ROUTER
+     * =========================================================================
+     */
+    function setActiveNav(navKey) {
+      appState.activeNav = navKey;
+
+      // If switching to a specific language tab, ensure selectedLessonId belongs to that language
+      if (navKey === 'en' || navKey === 'ru' || navKey === 'zh') {
+        const curr = LESSONS.find(l => l.id === appState.selectedLessonId);
+        if (!curr || curr.lang !== navKey) {
+          const firstUnmastered = LESSONS.find(l => l.lang === navKey && !appState.masteredIds.includes(l.id));
+          const firstInLang = LESSONS.find(l => l.lang === navKey);
+          appState.selectedLessonId = (firstUnmastered || firstInLang).id;
+        }
+      }
+
+      saveState();
+
+      // Update Nav Button Visuals & Glow
+      document.querySelectorAll('.pro-nav-item').forEach(btn => {
+        const key = btn.getAttribute('data-nav');
+        const isActive = key === navKey;
+        if (isActive) {
+          btn.className = 'pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border-2 border-indigo-500 bg-indigo-500/15 dark:bg-indigo-500/20 shadow-lg shadow-indigo-500/20 scale-[1.01] transition-all duration-300 cursor-pointer';
+        } else {
+          btn.className = 'pro-nav-item group relative overflow-hidden rounded-2xl p-3 text-left border border-slate-200/80 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-800/45 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition-all duration-300 cursor-pointer';
+        }
+      });
+
+      // Toggle Views
+      const dashView = document.getElementById('view-dashboard');
+      const studioView = document.getElementById('view-studio');
+      const reviewView = document.getElementById('view-review');
+
+      dashView.classList.add('hidden');
+      studioView.classList.add('hidden');
+      reviewView.classList.add('hidden');
+
+      if (navKey === 'dashboard') {
+        dashView.classList.remove('hidden');
+        renderDashboardMap();
+      } else if (navKey === 'review') {
+        reviewView.classList.remove('hidden');
+        renderMasteredBank();
+        loadNextGlobalQuizQuestion();
+      } else {
+        studioView.classList.remove('hidden');
+        const titles = {
+          en: '🇬🇧 Ingliz tili darslari (1–34)',
+          ru: '🇷🇺 Rus tili darslari (35–67)',
+          zh: '🇨🇳 Xitoy tili darslari (68–100)'
+        };
+        document.getElementById('studio-sidebar-title').textContent = titles[navKey] || 'Darsliklar';
+        renderLessonList();
+        renderActiveLesson();
+      }
+    }
+
+    function renderDashboardMap() {
+      const grid = document.getElementById('dashboard-map-grid');
+      if (!grid) return;
+      const masteredSet = new Set(appState.masteredIds);
+
+      grid.innerHTML = LESSONS.map(l => {
+        const done = masteredSet.has(l.id);
+        const langRing =
+          l.lang === 'en' ? 'hover:border-indigo-500' :
+          l.lang === 'ru' ? 'hover:border-cyan-500' : 'hover:border-emerald-500';
+        const bgClass = done
+          ? 'bg-emerald-500 text-white border-emerald-400 shadow-sm shadow-emerald-500/30'
+          : `bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 ${langRing}`;
+
+        return `
+          <button
+            type="button"
+            data-map-id="${l.id}"
+            title="#${l.id} (${l.langName}): ${escapeHtml(l.target)} — ${escapeHtml(l.uz)}"
+            class="h-9 rounded-xl border text-xs font-extrabold transition cursor-pointer flex items-center justify-center ${bgClass}"
+          >${l.id}</button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('button[data-map-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = Number(btn.getAttribute('data-map-id'));
+          const lesson = LESSONS.find(x => x.id === id);
+          if (lesson) {
+            appState.selectedLessonId = lesson.id;
+            setActiveNav(lesson.lang);
+          }
+        });
+      });
+    }
+
+    /**
+     * =========================================================================
+     * LESSON LIST & STUDIO RENDERING
+     * =========================================================================
+     */
+    function getFilteredLessonsForCurrentLang() {
+      const lang = ['en', 'ru', 'zh'].includes(appState.activeNav) ? appState.activeNav : 'en';
+      const q = (appState.searchQuery || '').trim().toLowerCase();
+      const masteredSet = new Set(appState.masteredIds);
+
+      return LESSONS.filter(l => {
+        if (l.lang !== lang) return false;
+        const isMastered = masteredSet.has(l.id);
+        if (appState.filterStatus === 'mastered' && !isMastered) return false;
+        if (appState.filterStatus === 'unmastered' && isMastered) return false;
+
+        if (q) {
+          const hay = `#${l.id} ${l.target} ${l.pronunciation} ${l.uz} ${l.topic}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderLessonList() {
+      const listEl = document.getElementById('lesson-list');
+      const countEl = document.getElementById('visible-count-label');
+      if (!listEl) return;
+
+      const items = getFilteredLessonsForCurrentLang();
+      const masteredSet = new Set(appState.masteredIds);
+
+      countEl.textContent = `${items.length} ta dars`;
+
+      if (items.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-8 px-4 rounded-2xl bg-slate-100/70 dark:bg-slate-800/40 border border-dashed border-slate-300 dark:border-slate-700 text-xs text-slate-500">
+            Mos darslik topilmadi.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = items.map(lesson => {
+        const isSelected = lesson.id === appState.selectedLessonId;
+        const isMastered = masteredSet.has(lesson.id);
+
+        const selectedCls = isSelected
+          ? 'bg-indigo-500/15 dark:bg-indigo-500/20 border-indigo-500 shadow-md ring-1 ring-indigo-500/40'
+          : 'bg-slate-100/75 dark:bg-slate-800/50 hover:bg-slate-200/70 dark:hover:bg-slate-800 border-slate-200/70 dark:border-slate-700/60';
+
+        return `
+          <button
+            type="button"
+            data-lesson-id="${lesson.id}"
+            class="lesson-item w-full text-left p-3.5 rounded-2xl border transition flex items-center justify-between gap-3 cursor-pointer ${selectedCls}"
+          >
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 mb-0.5">
+                <span class="text-xs font-black text-slate-400">#${lesson.id}</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-200/70 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300">
+                  ${escapeHtml(lesson.topic)}
+                </span>
+              </div>
+              <div class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white truncate ${lesson.lang === 'zh' ? 'font-cn' : ''}">
+                ${escapeHtml(lesson.target)}
+              </div>
+              <div class="text-xs text-slate-600 dark:text-slate-400 truncate">
+                ${escapeHtml(lesson.uz)}
+              </div>
+            </div>
+            <div class="shrink-0">
+              ${isMastered
+                ? '<span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30">Yodlangan ✓</span>'
+                : '<span class="text-slate-400 text-xs font-bold">→</span>'}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('.lesson-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectLesson(Number(btn.getAttribute('data-lesson-id')));
+        });
+      });
+    }
+
+    function getCurrentLesson() {
+      return LESSONS.find(l => l.id === appState.selectedLessonId) || LESSONS[0];
+    }
+
+    function setLessonMode(mode) {
+      appState.activeMode = mode;
+      saveState();
+
+      document.querySelectorAll('.mode-tab-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-mode') === mode;
+        btn.className = isAct
+          ? 'mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-extrabold transition cursor-pointer bg-indigo-600 text-white shadow-md shadow-indigo-600/25'
+          : 'mode-tab-btn py-2.5 px-3 rounded-xl text-xs font-bold transition cursor-pointer text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-700/60';
+      });
+
+      ['listen', 'flashcard', 'write', 'quiz'].forEach(m => {
+        const panel = document.getElementById(`mode-panel-${m}`);
+        if (panel) panel.classList.toggle('hidden', m !== mode);
+      });
+
+      if (mode === 'quiz') {
+        renderSingleLessonQuiz();
+      }
+    }
+
+    function renderActiveLesson() {
+      resetSpeakUI();
+      const lesson = getCurrentLesson();
+
+      document.getElementById('lesson-number-badge').textContent = `Dars #${lesson.id}`;
+      document.getElementById('lesson-lang-badge').textContent = lesson.langName;
+      document.getElementById('lesson-topic-badge').textContent = lesson.topic;
+
+      const targetEl = document.getElementById('lesson-target');
+      targetEl.textContent = lesson.target;
+      targetEl.classList.toggle('font-cn', lesson.lang === 'zh');
+
+      document.getElementById('lesson-pronunciation').textContent = lesson.pronunciation;
+      document.getElementById('lesson-translation').textContent = lesson.uz;
+      document.getElementById('lesson-tip').textContent = lesson.tip;
+
+      const exEl = document.getElementById('lesson-example-target');
+      exEl.textContent = lesson.exampleTarget;
+      exEl.classList.toggle('font-cn', lesson.lang === 'zh');
+      document.getElementById('lesson-example-translit').textContent = lesson.exampleTranslit;
+      document.getElementById('lesson-example-uz').textContent = lesson.exampleUz;
+
+      // Flashcard setup
+      isCardFlipped = false;
+      document.getElementById('flashcard-inner').classList.remove('rotate-y-180');
+      const fcFront = document.getElementById('fc-front-target');
+      fcFront.textContent = lesson.target;
+      fcFront.classList.toggle('font-cn', lesson.lang === 'zh');
+      document.getElementById('fc-front-pron').textContent = lesson.pronunciation;
+      document.getElementById('fc-back-uz').textContent = lesson.uz;
+      document.getElementById('fc-back-example').textContent = `${lesson.exampleTarget} — ${lesson.exampleUz}`;
+
+      // Memorized button state
+      const isMastered = appState.masteredIds.includes(lesson.id);
+      const memBtn = document.getElementById('toggle-memorized-btn');
+      const memIcon = document.getElementById('memorized-btn-icon');
+      const memText = document.getElementById('memorized-btn-text');
+
+      if (isMastered) {
+        memBtn.className = 'px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold transition flex items-center gap-2 cursor-pointer border bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border-emerald-500/40';
+        memIcon.textContent = '✅';
+        memText.textContent = 'Yodlangan';
+      } else {
+        memBtn.className = 'px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold transition flex items-center gap-2 cursor-pointer border bg-slate-100 dark:bg-slate-800 hover:bg-emerald-500/15 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-700';
+        memIcon.textContent = '📌';
+        memText.textContent = 'Yodladim deb belgilash';
+      }
+
+      // Write practice setup
+      document.getElementById('practice-prompt-uz').textContent = lesson.uz;
+      document.getElementById('practice-char-hint').textContent = `(${lesson.target.length} belgi)`;
+      document.getElementById('practice-attempts-badge').textContent = `Urinish: ${appState.attemptsByLesson[lesson.id] || 0}`;
+      const pInput = document.getElementById('practice-input');
+      pInput.value = '';
+      pInput.classList.toggle('font-cn', lesson.lang === 'zh');
+      document.getElementById('practice-feedback').classList.add('hidden');
+      renderHelperChips(lesson);
+
+      // Prev / Next within current language
+      const langLessons = LESSONS.filter(l => l.lang === lesson.lang);
+      const posIdx = langLessons.findIndex(l => l.id === lesson.id);
+      document.getElementById('prev-lesson-btn').disabled = posIdx <= 0;
+      document.getElementById('next-lesson-btn').disabled = posIdx >= langLessons.length - 1;
+      document.getElementById('nav-position-text').textContent = `${lesson.langName} • ${posIdx + 1} / ${langLessons.length}`;
+
+      setLessonMode(appState.activeMode || 'listen');
+    }
+
+    function renderHelperChips(lesson) {
+      const row = document.getElementById('helper-chips-row');
+      if (!row) return;
+
+      let chars = [];
+      if (lesson.lang === 'ru') {
+        chars = ['ё', 'й', 'ъ', 'ы', 'ь', 'э', 'ю', 'я', 'ч', 'ш', 'щ'];
+      } else if (lesson.lang === 'zh') {
+        chars = [...new Set(lesson.target.split('').filter(c => c.trim() !== ''))];
+      } else {
+        row.innerHTML = '';
+        return;
+      }
+
+      row.innerHTML = `
+        <span class="text-[11px] text-slate-400 mr-1">Tezkor belgilar:</span>
+        ${chars.map(ch => `
+          <button
+            type="button"
+            data-char="${escapeHtml(ch)}"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold bg-white dark:bg-slate-800 hover:bg-indigo-500/20 border border-slate-200 dark:border-slate-700 transition cursor-pointer ${lesson.lang === 'zh' ? 'font-cn text-sm' : ''}"
+          >${escapeHtml(ch)}</button>
+        `).join('')}
+      `;
+
+      row.querySelectorAll('button[data-char]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const ch = btn.getAttribute('data-char');
+          const input = document.getElementById('practice-input');
+          const s = input.selectionStart ?? input.value.length;
+          const e = input.selectionEnd ?? input.value.length;
+          input.value = input.value.slice(0, s) + ch + input.value.slice(e);
+          input.focus();
+          input.setSelectionRange(s + ch.length, s + ch.length);
+        });
+      });
+    }
+
+    function selectLesson(id) {
+      const found = LESSONS.find(l => l.id === id);
+      if (!found) return;
+      appState.selectedLessonId = found.id;
+      saveState();
+      renderLessonList();
+      renderActiveLesson();
+    }
+
+    /**
+     * =========================================================================
+     * WRITING PRACTICE, SINGLE LESSON QUIZ & GLOBAL MINI QUIZ
+     * =========================================================================
+     */
+    function normalizeAnswer(str) {
+      return String(str || '')
+        .trim()
+        .toLowerCase()
+        .replace(/[.,!?;:'"“”‘’？。，！]/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function handlePracticeSubmit(e) {
+      e.preventDefault();
+      const lesson = getCurrentLesson();
+      const input = document.getElementById('practice-input');
+      const feedback = document.getElementById('practice-feedback');
+      const box = document.getElementById('practice-box');
+
+      const val = input.value.trim();
+      if (!val) {
+        feedback.className = 'mt-3.5 p-3.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30';
+        feedback.textContent = 'Avval javobni yozing!';
+        feedback.classList.remove('hidden');
+        input.focus();
+        return;
+      }
+
+      const attempts = (appState.attemptsByLesson[lesson.id] || 0) + 1;
+      appState.attemptsByLesson[lesson.id] = attempts;
+      document.getElementById('practice-attempts-badge').textContent = `Urinish: ${attempts}`;
+
+      const valid = [lesson.target, ...(lesson.altAnswers || [])].map(normalizeAnswer);
+      if (valid.includes(normalizeAnswer(val))) {
+        const isFirst = !appState.practicedIds.includes(lesson.id);
+        if (isFirst) appState.practicedIds.push(lesson.id);
+        if (!appState.masteredIds.includes(lesson.id)) {
+          appState.masteredIds.push(lesson.id);
+        }
+        awardXP(isFirst ? 25 : 5, box);
+        saveState();
+        renderLessonList();
+        renderActiveLesson();
+        setLessonMode('write');
+
+        const fb = document.getElementById('practice-feedback');
+        fb.className = 'mt-3.5 p-3.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/35';
+        fb.innerHTML = `🎉 Ajoyib! To'g'ri yozdingiz: <span class="underline">${escapeHtml(lesson.target)}</span>`;
+        fb.classList.remove('hidden');
+        speakText(lesson.target, lesson.speechLang, 1.0, false);
+      } else {
+        saveState();
+        box.classList.remove('animate-shake');
+        void box.offsetWidth;
+        box.classList.add('animate-shake');
+
+        feedback.className = 'mt-3.5 p-3.5 rounded-xl text-xs sm:text-sm font-semibold bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-500/35';
+        feedback.innerHTML = `❌ Xato. O'qilishi: <strong>${escapeHtml(lesson.pronunciation)}</strong> — qayta urinib ko'ring.`;
+        feedback.classList.remove('hidden');
+      }
+    }
+
+    function renderSingleLessonQuiz() {
+      const lesson = getCurrentLesson();
+      const qEl = document.getElementById('lesson-quiz-question');
+      const optsEl = document.getElementById('lesson-quiz-options');
+      const fbEl = document.getElementById('lesson-quiz-feedback');
+
+      qEl.textContent = lesson.target;
+      qEl.classList.toggle('font-cn', lesson.lang === 'zh');
+      fbEl.classList.add('hidden');
+
+      const distractors = LESSONS.filter(l => l.id !== lesson.id && l.uz !== lesson.uz)
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 3);
+      const choices = [lesson, ...distractors].sort(() => Math.random() - 0.5);
+
+      optsEl.innerHTML = choices.map(c => `
+        <button
+          type="button"
+          data-choice-id="${c.id}"
+          class="p-3.5 rounded-2xl text-left text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 hover:bg-indigo-500/15 border border-slate-200 dark:border-slate-700 transition cursor-pointer"
+        >${escapeHtml(c.uz)}</button>
+      `).join('');
+
+      optsEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pickedId = Number(btn.getAttribute('data-choice-id'));
+          if (pickedId === lesson.id) {
+            btn.className = 'p-3.5 rounded-2xl text-left text-xs sm:text-sm font-extrabold bg-emerald-500 text-white border border-emerald-400';
+            fbEl.className = 'mt-3.5 p-3 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-300';
+            fbEl.textContent = '✅ To‘g‘ri javob! +10 XP';
+            fbEl.classList.remove('hidden');
+            awardXP(10, btn);
+            speakText(lesson.target, lesson.speechLang, 1.0, false);
+          } else {
+            btn.className = 'p-3.5 rounded-2xl text-left text-xs sm:text-sm font-bold bg-rose-500/20 text-rose-500 border border-rose-500/40';
+            fbEl.className = 'mt-3.5 p-3 rounded-xl text-xs sm:text-sm font-bold bg-rose-500/15 text-rose-600 dark:text-rose-300';
+            fbEl.textContent = '❌ Noto‘g‘ri, boshqa variantni tanlab ko‘ring.';
+            fbEl.classList.remove('hidden');
+          }
+        });
+      });
+    }
+
+    /**
+     * =========================================================================
+     * REVIEW & GLOBAL MINI QUIZ VIEW
+     * =========================================================================
+     */
+    function renderMasteredBank() {
+      const listEl = document.getElementById('mastered-bank-list');
+      const countEl = document.getElementById('mastered-bank-count');
+      const masteredLessons = LESSONS.filter(l => appState.masteredIds.includes(l.id));
+
+      countEl.textContent = `${masteredLessons.length} ta so'z`;
+
+      if (masteredLessons.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-10 px-4 rounded-2xl bg-slate-100/70 dark:bg-slate-800/40 border border-dashed border-slate-300 dark:border-slate-700 text-xs sm:text-sm text-slate-500">
+            Hali yodlangan darsliklar yo‘q. Darsliklarga kirib "Yodladim" tugmasini bosing!
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = masteredLessons.map(l => `
+        <div class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-400">#${l.id} • ${escapeHtml(l.langName)}</div>
+            <div class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white ${l.lang === 'zh' ? 'font-cn' : ''}">
+              ${escapeHtml(l.target)} <span class="text-xs font-normal text-indigo-500">${escapeHtml(l.pronunciation)}</span>
+            </div>
+            <div class="text-xs text-emerald-600 dark:text-emerald-400 font-semibold">${escapeHtml(l.uz)}</div>
+          </div>
+          <button
+            type="button"
+            data-bank-speak="${l.id}"
+            class="px-3 py-2 rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-600 dark:text-indigo-300 text-xs font-bold cursor-pointer shrink-0"
+          >🔊</button>
+        </div>
+      `).join('');
+
+      listEl.querySelectorAll('button[data-bank-speak]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = LESSONS.find(x => x.id === Number(btn.getAttribute('data-bank-speak')));
+          if (item) speakText(item.target, item.speechLang, 1.0, false);
+        });
+      });
+    }
+
+    function loadNextGlobalQuizQuestion() {
+      const langFilter = document.getElementById('global-quiz-lang-select').value;
+      const pool = langFilter === 'all' ? LESSONS : LESSONS.filter(l => l.lang === langFilter);
+      const qLesson = pool[Math.floor(Math.random() * pool.length)];
+      currentGlobalQuizLesson = qLesson;
+
+      document.getElementById('gq-lang-badge').textContent = qLesson.langName;
+      const qEl = document.getElementById('gq-question');
+      qEl.textContent = qLesson.target;
+      qEl.classList.toggle('font-cn', qLesson.lang === 'zh');
+      document.getElementById('gq-pronunciation').textContent = qLesson.pronunciation;
+      document.getElementById('gq-score-label').textContent = `To'g'ri javoblar: ${appState.globalQuizScore || 0}`;
+
+      const distractors = LESSONS.filter(l => l.id !== qLesson.id && l.uz !== qLesson.uz)
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 3);
+      const options = [qLesson, ...distractors].sort(() => Math.random() - 0.5);
+
+      const optsContainer = document.getElementById('gq-options');
+      let answered = false;
+
+      optsContainer.innerHTML = options.map(opt => `
+        <button
+          type="button"
+          data-opt-id="${opt.id}"
+          class="p-3.5 rounded-2xl text-left text-xs sm:text-sm font-bold bg-slate-100/90 dark:bg-slate-800/80 hover:bg-indigo-500/15 border border-slate-200 dark:border-slate-700 transition cursor-pointer"
+        >${escapeHtml(opt.uz)}</button>
+      `).join('');
+
+      optsContainer.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (answered) return;
+          answered = true;
+          const id = Number(btn.getAttribute('data-opt-id'));
+          if (id === qLesson.id) {
+            btn.className = 'p-3.5 rounded-2xl text-left text-xs sm:text-sm font-extrabold bg-emerald-600 text-white border border-emerald-400';
+            appState.globalQuizScore = (appState.globalQuizScore || 0) + 1;
+            document.getElementById('gq-score-label').textContent = `To'g'ri javoblar: ${appState.globalQuizScore}`;
+            awardXP(20, btn);
+            speakText(qLesson.target, qLesson.speechLang, 1.0, false);
+            showToast('Barakalla! +20 XP', 'success');
+          } else {
+            btn.className = 'p-3.5 rounded-2xl text-left text-xs sm:text-sm font-bold bg-rose-600 text-white border border-rose-400';
+            showToast(`To'g'ri javob: ${qLesson.uz}`, 'error');
+          }
+        });
+      });
+    }
+
+    /**
+     * =========================================================================
+     * EVENT BINDING & INITIALIZATION
+     * =========================================================================
+     */
+    function applyTheme() {
+      const html = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (appState.theme === 'dark') {
+        html.classList.add('dark');
+        icon.textContent = '☀️';
+      } else {
+        html.classList.remove('dark');
+        icon.textContent = '🌙';
+      }
+    }
+
+    function bindEvents() {
+      // Theme toggle
+      document.getElementById('theme-toggle-btn').addEventListener('click', () => {
+        appState.theme = appState.theme === 'dark' ? 'light' : 'dark';
+        saveState();
+        applyTheme();
+      });
+
+      // Reset progress
+      document.getElementById('reset-progress-btn').addEventListener('click', () => {
+        const keepTheme = appState.theme;
+        appState = getDefaultState();
+        appState.theme = keepTheme;
+        saveState();
+        updateAllProgressUI();
+        setActiveNav(appState.activeNav);
+        showToast('Barcha natijalar tozalandi.', 'warning');
+      });
+
+      // PRO Nav Menu items
+      document.querySelectorAll('.pro-nav-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setActiveNav(btn.getAttribute('data-nav'));
+        });
+      });
+
+      // Dashboard jump buttons
+      document.querySelectorAll('button[data-jump-lang]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setActiveNav(btn.getAttribute('data-jump-lang'));
+        });
+      });
+
+      document.getElementById('continue-last-btn').addEventListener('click', () => {
+        const lesson = getCurrentLesson();
+        setActiveNav(lesson.lang);
+      });
+
+      // Studio Search & Filter
+      document.getElementById('lesson-search-input').addEventListener('input', (e) => {
+        appState.searchQuery = e.target.value;
+        renderLessonList();
+      });
+
+      document.getElementById('status-filter-select').addEventListener('change', (e) => {
+        appState.filterStatus = e.target.value;
+        renderLessonList();
+      });
+
+      // Lesson Mode Tabs
+      document.querySelectorAll('.mode-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setLessonMode(btn.getAttribute('data-mode'));
+        });
+      });
+
+      // Audio Controls
+      document.getElementById('speak-target-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        speakText(l.target, l.speechLang, 1.0, true);
+      });
+
+      document.getElementById('speak-slow-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        speakText(l.target, l.speechLang, 0.65, true);
+      });
+
+      document.getElementById('speak-example-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        speakText(l.exampleTarget, l.speechLang, 1.0, false);
+      });
+
+      // Flashcard Flip & Master
+      const toggleFlip = () => {
+        isCardFlipped = !isCardFlipped;
+        document.getElementById('flashcard-inner').classList.toggle('rotate-y-180', isCardFlipped);
+      };
+      document.getElementById('flashcard-container').addEventListener('click', toggleFlip);
+      document.getElementById('flip-card-btn').addEventListener('click', toggleFlip);
+
+      document.getElementById('fc-speak-btn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        const l = getCurrentLesson();
+        speakText(l.target, l.speechLang, 1.0, false);
+      });
+
+      document.getElementById('fc-master-btn').addEventListener('click', (e) => {
+        const l = getCurrentLesson();
+        if (!appState.masteredIds.includes(l.id)) {
+          appState.masteredIds.push(l.id);
+          awardXP(15, e.currentTarget);
+          saveState();
+          updateAllProgressUI();
+          renderLessonList();
+          renderActiveLesson();
+          showToast(`#${l.id} darslik yodlandi! +15 XP`, 'success');
+        } else {
+          showToast('Bu darslik allaqachon yodlangan!', 'info');
+        }
+      });
+
+      // Memorized Top Toggle
+      document.getElementById('toggle-memorized-btn').addEventListener('click', (e) => {
+        const l = getCurrentLesson();
+        const idx = appState.masteredIds.indexOf(l.id);
+        if (idx >= 0) {
+          appState.masteredIds.splice(idx, 1);
+          showToast(`#${l.id} yodlanganlardan olindi.`, 'info');
+        } else {
+          appState.masteredIds.push(l.id);
+          awardXP(15, e.currentTarget);
+          showToast(`#${l.id} yodlandi! +15 XP`, 'success');
+        }
+        saveState();
+        updateAllProgressUI();
+        renderLessonList();
+        renderActiveLesson();
+      });
+
+      // Writing Practice
+      document.getElementById('practice-form').addEventListener('submit', handlePracticeSubmit);
+      document.getElementById('show-hint-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        const cur = appState.hintRevealedByLesson[l.id] || 0;
+        const next = Math.min(l.target.length, cur + 1);
+        appState.hintRevealedByLesson[l.id] = next;
+        saveState();
+        const input = document.getElementById('practice-input');
+        input.value = l.target.slice(0, next);
+        input.focus();
+      });
+
+      // Single Lesson Quiz Audio
+      document.getElementById('lesson-quiz-audio-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        speakText(l.target, l.speechLang, 1.0, false);
+      });
+
+      // Prev / Next Lesson inside Language
+      document.getElementById('prev-lesson-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        const group = LESSONS.filter(x => x.lang === l.lang);
+        const idx = group.findIndex(x => x.id === l.id);
+        if (idx > 0) selectLesson(group[idx - 1].id);
+      });
+
+      document.getElementById('next-lesson-btn').addEventListener('click', () => {
+        const l = getCurrentLesson();
+        const group = LESSONS.filter(x => x.lang === l.lang);
+        const idx = group.findIndex(x => x.id === l.id);
+        if (idx < group.length - 1) selectLesson(group[idx + 1].id);
+      });
+
+      // Global Quiz Controls
+      document.getElementById('global-quiz-lang-select').addEventListener('change', loadNextGlobalQuizQuestion);
+      document.getElementById('gq-next-btn').addEventListener('click', loadNextGlobalQuizQuestion);
+      document.getElementById('gq-speak-btn').addEventListener('click', () => {
+        if (currentGlobalQuizLesson) {
+          speakText(currentGlobalQuizLesson.target, currentGlobalQuizLesson.speechLang, 1.0, false);
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      applyTheme();
+      updateAllProgressUI();
+      bindEvents();
+      setActiveNav(appState.activeNav || 'dashboard');
+    });
+  </script>
+</body>
+</html>
